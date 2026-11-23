@@ -4,7 +4,7 @@
     "inicio": "2026-11-09T09:31:00",
     "fin": "2026-11-09T10:16:00",
     "expediente": "INT-GEST",
-    "confianza": 0.605,
+    "confianza": 0.229,
     "alternativas": [
       [
         "INT-GEST",
@@ -28,7 +28,7 @@
     "eventos": [
       "ev00176"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
     "minutos": 45.0,
     "horas_facturables": 0.8
@@ -38,7 +38,7 @@
     "inicio": "2026-11-09T10:18:00",
     "fin": "2026-11-09T11:33:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.706,
+    "confianza": 0.158,
     "alternativas": [
       [
         "EXP-2026-0142",
@@ -60,7 +60,7 @@
     "eventos": [
       "ev00177"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
     "minutos": 75.0,
     "horas_facturables": 1.3
@@ -70,19 +70,15 @@
     "inicio": "2026-11-09T11:44:00",
     "fin": "2026-11-09T12:20:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.786,
+    "confianza": 0.929,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.577
+        0.862
       ],
       [
         "INT-GEST",
-        0.242
-      ],
-      [
-        "INT-FORM",
-        0.181
+        0.138
       ]
     ],
     "explicacion": [
@@ -106,19 +102,19 @@
     "inicio": "2026-11-09T12:24:00",
     "fin": "2026-11-09T13:14:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.911,
+    "confianza": 0.952,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.823
+        0.904
       ],
       [
         "EXP-2026-0165",
-        0.048
+        0.053
       ],
       [
-        "INT-FORM",
-        0.045
+        "EXP-2026-0149",
+        0.043
       ]
     ],
     "explicacion": [
@@ -146,26 +142,27 @@
     "inicio": "2026-11-09T15:38:00",
     "fin": "2026-11-09T18:31:00",
     "expediente": "EXP-2026-0149",
-    "confianza": 0.808,
+    "confianza": 0.988,
     "alternativas": [
       [
         "EXP-2026-0149",
-        0.617
+        0.977
       ],
       [
-        "INT-FORM",
-        0.184
+        "EXP-2026-0120",
+        0.014
       ],
       [
-        "INT-GEST",
-        0.184
+        "EXP-2026-0142",
+        0.008
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0149 Láctea Miño - Recurso subvención» (123 min)",
       "Menciona a «Cooperativa Láctea do Miño» (123 min)",
       "Palabras clave: «recurso», «subvención» (107 min)",
-      "146 de 160 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Cooperativa Láctea do Miño de los minutos anteriores (7 min)",
+      "153 de 160 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción/revisión de «Recurso contencioso subvencion»; Redacción/revisión de «Escrito interposicion»; Análisis de «Expediente administrativo».",
     "eventos": [
@@ -259,19 +256,19 @@
     "inicio": "2026-11-10T09:57:00",
     "fin": "2026-11-10T11:27:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.83,
+    "confianza": 0.906,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.666
+        0.819
       ],
       [
-        "INT-FORM",
-        0.095
+        "EXP-2026-0157",
+        0.076
       ],
       [
-        "INT-GEST",
-        0.095
+        "EXP-2026-0120",
+        0.061
       ]
     ],
     "explicacion": [
@@ -302,26 +299,26 @@
     "inicio": "2026-11-10T12:46:00",
     "fin": "2026-11-10T14:05:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.783,
+    "confianza": 0.863,
     "alternativas": [
       [
         "EXP-2026-0157",
-        0.566
+        0.726
       ],
       [
         "EXP-2026-0149",
-        0.163
+        0.172
       ],
       [
         "EXP-2026-0142",
-        0.091
+        0.096
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0157 Rías Altas - Contratos suministro» (20 min)",
       "Texto similar a la ficha del expediente (similitud 0.40) (24 min)",
-      "Texto similar a la ficha del expediente (similitud 0.20) (35 min)",
-      "37 de 76 min con señales directas de este expediente",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (35 min)",
+      "72 de 76 min con señales directas de este expediente",
       "Incluye 1 interrupción/es breve/s de otros asuntos"
     ],
     "descripcion": "Redacción de documentación; Análisis de «Contrato suministro vigente»; Investigación jurídica (cláusula penal contratos mercantiles moderación judicial).",
@@ -344,22 +341,23 @@
     "inicio": "2026-11-10T15:29:00",
     "fin": "2026-11-10T16:02:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.909,
+    "confianza": 0.92,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.833
+        0.855
       ],
       [
         "EXP-2026-0157",
-        0.167
+        0.145
       ]
     ],
     "explicacion": [
       "Interlocutor cfo@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (7 min)",
       "Interlocutor legal@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (6 min)",
       "Historial: cfo@ghatlantico.example aparece en 6 de 6 actividades validadas de este expediente (7 min)",
-      "13 de 31 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Grupo Hotelero Atlántico S.A. de los minutos anteriores (8 min)",
+      "21 de 31 min con señales directas de este expediente"
     ],
     "descripcion": "Correspondencia con el equipo; Correspondencia con el cliente.",
     "eventos": [
@@ -378,33 +376,94 @@
   {
     "id": "p0011",
     "inicio": "2026-11-10T16:07:00",
-    "fin": "2026-11-10T17:47:00",
+    "fin": "2026-11-10T16:14:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.722,
+    "confianza": 0.197,
     "alternativas": [
       [
         "EXP-2026-0142",
+        0.556
+      ],
+      [
+        "EXP-2026-0171",
         0.444
+      ]
+    ],
+    "explicacion": [
+      "Texto similar a la ficha del expediente (similitud 0.33) (7 min)",
+      "7 de 7 min con señales directas de este expediente",
+      "Duda con EXP-2026-0171 (44% del peso)"
+    ],
+    "descripcion": "Investigación jurídica (prescripción acción reclamación facturas).",
+    "eventos": [
+      "ev00230"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 7.0,
+    "horas_facturables": 0.2
+  },
+  {
+    "id": "p0012",
+    "inicio": "2026-11-10T16:14:00",
+    "fin": "2026-11-10T16:43:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.158,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.413
       ],
       [
         "EXP-2026-0165",
-        0.116
+        0.296
       ],
       [
         "EXP-2026-0098",
-        0.114
+        0.291
+      ]
+    ],
+    "explicacion": [
+      "Contexto: continúa el trabajo de Grupo Hotelero Atlántico S.A. de los minutos anteriores (29 min)",
+      "29 de 29 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación.",
+    "eventos": [
+      "ev00231"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 29.0,
+    "horas_facturables": 0.5
+  },
+  {
+    "id": "p0013",
+    "inicio": "2026-11-10T16:44:00",
+    "fin": "2026-11-10T17:47:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.825,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.649
+      ],
+      [
+        "EXP-2026-0157",
+        0.167
+      ],
+      [
+        "EXP-2026-0165",
+        0.093
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (46 min)",
       "Menciona a «Distribuciones Meseta S.A.» (46 min)",
       "Historial: este archivo se imputó aquí 2 de 2 veces (26 min)",
-      "70 de 99 min con señales directas de este expediente"
+      "63 de 63 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción de documentación; Análisis de «Facturas impagadas Meseta»; Análisis de «Decreto admision demanda».",
     "eventos": [
-      "ev00230",
-      "ev00231",
       "ev00232",
       "ev00233",
       "ev00234",
@@ -412,27 +471,19 @@
     ],
     "estado": "propuesto",
     "fuente": "motor",
-    "minutos": 100.0,
-    "horas_facturables": 1.7
+    "minutos": 63.0,
+    "horas_facturables": 1.1
   },
   {
-    "id": "p0012",
+    "id": "p0014",
     "inicio": "2026-11-10T17:48:00",
     "fin": "2026-11-10T18:43:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.865,
+    "confianza": 1.0,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.73
-      ],
-      [
-        "INT-FORM",
-        0.135
-      ],
-      [
-        "INT-GEST",
-        0.135
+        1.0
       ]
     ],
     "explicacion": [
@@ -454,23 +505,15 @@
     "horas_facturables": 1.0
   },
   {
-    "id": "p0013",
+    "id": "p0015",
     "inicio": "2026-11-10T18:44:00",
     "fin": "2026-11-10T19:04:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.83,
+    "confianza": 0.997,
     "alternativas": [
       [
         "EXP-2026-0120",
-        0.666
-      ],
-      [
-        "INT-FORM",
-        0.167
-      ],
-      [
-        "INT-GEST",
-        0.167
+        1.0
       ]
     ],
     "explicacion": [
@@ -490,7 +533,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0014",
+    "id": "p0016",
     "inicio": "2026-11-11T08:58:00",
     "fin": "2026-11-11T09:03:00",
     "expediente": "EXP-2026-0165",
@@ -526,23 +569,15 @@
     "horas_facturables": 0.1
   },
   {
-    "id": "p0015",
+    "id": "p0017",
     "inicio": "2026-11-11T09:04:00",
     "fin": "2026-11-11T09:43:00",
     "expediente": "EXP-2026-0133",
-    "confianza": 0.832,
+    "confianza": 1.0,
     "alternativas": [
       [
         "EXP-2026-0133",
-        0.665
-      ],
-      [
-        "INT-FORM",
-        0.168
-      ],
-      [
-        "INT-GEST",
-        0.168
+        1.0
       ]
     ],
     "explicacion": [
@@ -562,7 +597,7 @@
     "horas_facturables": 0.7
   },
   {
-    "id": "p0016",
+    "id": "p0018",
     "inicio": "2026-11-11T09:57:00",
     "fin": "2026-11-11T11:12:00",
     "expediente": "EXP-2026-0120",
@@ -597,23 +632,23 @@
     "horas_facturables": 1.3
   },
   {
-    "id": "p0017",
+    "id": "p0019",
     "inicio": "2026-11-11T11:18:00",
     "fin": "2026-11-11T12:32:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.835,
+    "confianza": 0.983,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.67
+        0.966
       ],
       [
         "INT-GEST",
-        0.169
+        0.023
       ],
       [
-        "INT-FORM",
-        0.153
+        "EXP-2026-0142",
+        0.011
       ]
     ],
     "explicacion": [
@@ -639,23 +674,19 @@
     "horas_facturables": 1.3
   },
   {
-    "id": "p0018",
+    "id": "p0020",
     "inicio": "2026-11-11T12:36:00",
     "fin": "2026-11-11T13:23:00",
     "expediente": "EXP-2026-0133",
-    "confianza": 0.859,
+    "confianza": 0.996,
     "alternativas": [
       [
         "EXP-2026-0133",
-        0.72
+        0.995
       ],
       [
-        "INT-FORM",
-        0.138
-      ],
-      [
-        "INT-GEST",
-        0.138
+        "EXP-2026-0142",
+        0.005
       ]
     ],
     "explicacion": [
@@ -679,23 +710,23 @@
     "horas_facturables": 0.8
   },
   {
-    "id": "p0019",
+    "id": "p0021",
     "inicio": "2026-11-11T13:24:00",
     "fin": "2026-11-11T14:15:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.778,
+    "confianza": 0.905,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.557
+        0.811
       ],
       [
-        "INT-FORM",
-        0.157
+        "EXP-2026-0171",
+        0.089
       ],
       [
-        "INT-GEST",
-        0.157
+        "EXP-2026-0120",
+        0.054
       ]
     ],
     "explicacion": [
@@ -720,23 +751,19 @@
     "horas_facturables": 0.9
   },
   {
-    "id": "p0020",
+    "id": "p0022",
     "inicio": "2026-11-11T15:37:00",
     "fin": "2026-11-11T16:00:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.762,
+    "confianza": 0.921,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.531
+        0.85
       ],
       [
-        "INT-FORM",
-        0.187
-      ],
-      [
-        "INT-GEST",
-        0.187
+        "EXP-2026-0171",
+        0.15
       ]
     ],
     "explicacion": [
@@ -755,7 +782,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0021",
+    "id": "p0023",
     "inicio": "2026-11-11T16:01:00",
     "fin": "2026-11-11T17:01:00",
     "expediente": "INT-FORM",
@@ -781,23 +808,19 @@
     "horas_facturables": 1.0
   },
   {
-    "id": "p0022",
+    "id": "p0024",
     "inicio": "2026-11-11T18:25:00",
     "fin": "2026-11-11T19:26:00",
     "expediente": "EXP-2026-0133",
-    "confianza": 0.901,
+    "confianza": 0.998,
     "alternativas": [
       [
         "EXP-2026-0133",
-        0.803
+        0.997
       ],
       [
-        "INT-FORM",
-        0.097
-      ],
-      [
-        "INT-GEST",
-        0.097
+        "EXP-2026-0171",
+        0.003
       ]
     ],
     "explicacion": [
@@ -819,30 +842,30 @@
     "horas_facturables": 1.1
   },
   {
-    "id": "p0023",
+    "id": "p0025",
     "inicio": "2026-11-12T08:46:00",
     "fin": "2026-11-12T10:23:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.764,
+    "confianza": 0.826,
     "alternativas": [
       [
         "EXP-2026-0142",
-        0.529
+        0.653
       ],
       [
         "EXP-2026-0157",
-        0.183
+        0.173
       ],
       [
         "EXP-2026-0165",
-        0.093
+        0.088
       ]
     ],
     "explicacion": [
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (60 min)",
       "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (15 min)",
       "Historial: título visto 2 de 2 veces en este expediente (26 min)",
-      "Historial: este archivo se imputó aquí 2 de 2 veces (15 min)",
-      "64 de 97 min con señales directas de este expediente"
+      "97 de 97 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción de documentación; Llamada con el cliente; Análisis de «Facturas impagadas Meseta».",
     "eventos": [
@@ -859,29 +882,26 @@
     "horas_facturables": 1.7
   },
   {
-    "id": "p0024",
+    "id": "p0026",
     "inicio": "2026-11-12T10:38:00",
     "fin": "2026-11-12T11:16:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.776,
+    "confianza": 0.864,
     "alternativas": [
       [
         "EXP-2026-0142",
-        0.552
+        0.729
       ],
       [
         "EXP-2026-0157",
-        0.211
-      ],
-      [
-        "INT-FORM",
-        0.118
+        0.271
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (20 min)",
       "Historial: este archivo se imputó aquí 3 de 3 veces (20 min)",
       "Menciona a «Distribuciones Meseta S.A.» (20 min)",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (9 min)",
       "35 de 37 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción/revisión de «Escrito aportacion documentos»; Llamada con el cliente; Correspondencia con el cliente.",
@@ -897,23 +917,15 @@
     "horas_facturables": 0.7
   },
   {
-    "id": "p0025",
+    "id": "p0027",
     "inicio": "2026-11-12T11:28:00",
     "fin": "2026-11-12T11:47:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.792,
+    "confianza": 0.998,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.587
-      ],
-      [
-        "INT-FORM",
-        0.206
-      ],
-      [
-        "INT-GEST",
-        0.206
+        1.0
       ]
     ],
     "explicacion": [
@@ -932,7 +944,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0026",
+    "id": "p0028",
     "inicio": "2026-11-12T11:53:00",
     "fin": "2026-11-12T13:23:00",
     "expediente": "EXP-2026-0165",
@@ -959,11 +971,11 @@
     "horas_facturables": 1.5
   },
   {
-    "id": "p0027",
+    "id": "p0029",
     "inicio": "2026-11-12T13:35:00",
     "fin": "2026-11-12T13:48:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.652,
+    "confianza": 0.227,
     "alternativas": [
       [
         "EXP-2026-0142",
@@ -985,17 +997,17 @@
     "eventos": [
       "ev00284"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
     "minutos": 13.0,
     "horas_facturables": 0.3
   },
   {
-    "id": "p0028",
+    "id": "p0030",
     "inicio": "2026-11-12T13:48:00",
     "fin": "2026-11-12T14:01:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.425,
+    "confianza": 0.015,
     "alternativas": [
       [
         "EXP-2026-0157",
@@ -1021,11 +1033,11 @@
     "horas_facturables": 0.3
   },
   {
-    "id": "p0029",
+    "id": "p0031",
     "inicio": "2026-11-12T14:01:00",
     "fin": "2026-11-12T14:06:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.738,
+    "confianza": 0.407,
     "alternativas": [
       [
         "EXP-2026-0120",
@@ -1052,13 +1064,13 @@
       "ev00286",
       "ev00287"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
     "minutos": 5.0,
     "horas_facturables": 0.1
   },
   {
-    "id": "p0030",
+    "id": "p0032",
     "inicio": "2026-11-12T14:06:00",
     "fin": "2026-11-12T14:12:00",
     "expediente": "EXP-2026-0142",
@@ -1089,137 +1101,73 @@
     "horas_facturables": 0.1
   },
   {
-    "id": "p0031",
-    "inicio": "2026-11-12T15:40:00",
-    "fin": "2026-11-12T16:25:00",
-    "expediente": "EXP-2026-0157",
-    "confianza": 0.982,
-    "alternativas": [
-      [
-        "EXP-2026-0157",
-        0.986
-      ],
-      [
-        "EXP-2026-0120",
-        0.005
-      ],
-      [
-        "EXP-2026-0098",
-        0.005
-      ]
-    ],
-    "explicacion": [
-      "Historial: título visto 3 de 3 veces en este expediente (29 min)",
-      "Historial: este archivo se imputó aquí 3 de 3 veces (14 min)",
-      "Texto similar a la ficha del expediente (similitud 0.49) (15 min)",
-      "43 de 44 min con señales directas de este expediente"
-    ],
-    "descripcion": "Investigación jurídica (cláusula penal contratos mercantiles moderación judicial); Análisis de «Condiciones generales proveedor»; Investigación jurídica (pacto de exclusividad contrato de suministro).",
-    "eventos": [
-      "ev00289",
-      "ev00290",
-      "ev00291",
-      "ev00292"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 45.0,
-    "horas_facturables": 0.8
-  },
-  {
-    "id": "p0032",
-    "inicio": "2026-11-12T16:25:00",
-    "fin": "2026-11-12T16:38:00",
-    "expediente": "EXP-2026-0142",
-    "confianza": 0.652,
-    "alternativas": [
-      [
-        "EXP-2026-0142",
-        0.552
-      ],
-      [
-        "EXP-2026-0157",
-        0.448
-      ]
-    ],
-    "explicacion": [
-      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
-      "Historial: jfernandez@riasaltas.example aparece en 7 de 11 actividades validadas de este expediente (13 min)",
-      "Texto similar a la ficha del expediente (similitud 0.13) (13 min)",
-      "13 de 13 min con señales directas de este expediente",
-      "Duda con EXP-2026-0157 (45% del peso)"
-    ],
-    "descripcion": "Llamada con el cliente.",
-    "eventos": [
-      "ev00293"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 13.0,
-    "horas_facturables": 0.3
-  },
-  {
     "id": "p0033",
-    "inicio": "2026-11-12T16:38:00",
+    "inicio": "2026-11-12T15:40:00",
     "fin": "2026-11-12T17:00:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.714,
+    "confianza": 0.873,
     "alternativas": [
       [
         "EXP-2026-0157",
-        0.429
+        0.746
       ],
       [
         "EXP-2026-0142",
-        0.152
+        0.186
       ],
       [
-        "INT-FORM",
-        0.152
+        "EXP-2026-0149",
+        0.062
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0157 Rías Altas - Contratos suministro» (22 min)",
-      "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (22 min)",
-      "Texto similar a la ficha del expediente (similitud 0.20) (20 min)",
-      "22 de 22 min con señales directas de este expediente"
+      "Historial: título visto 3 de 3 veces en este expediente (31 min)",
+      "Historial: este archivo se imputó aquí 3 de 3 veces (16 min)",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (13 min)",
+      "78 de 79 min con señales directas de este expediente"
     ],
-    "descripcion": "Redacción de documentación; Análisis de «Condiciones generales proveedor».",
+    "descripcion": "Redacción de documentación; Análisis de «Condiciones generales proveedor»; Investigación jurídica (cláusula penal contratos mercantiles moderación judicial).",
     "eventos": [
+      "ev00289",
+      "ev00290",
+      "ev00291",
+      "ev00292",
+      "ev00293",
       "ev00294",
       "ev00295"
     ],
     "estado": "propuesto",
     "fuente": "motor",
-    "minutos": 22.0,
-    "horas_facturables": 0.4
+    "minutos": 80.0,
+    "horas_facturables": 1.4
   },
   {
     "id": "p0034",
     "inicio": "2026-11-12T17:01:00",
     "fin": "2026-11-12T18:34:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.852,
+    "confianza": 0.972,
     "alternativas": [
       [
         "EXP-2026-0120",
-        0.703
+        0.944
       ],
       [
-        "INT-FORM",
-        0.13
+        "EXP-2026-0149",
+        0.02
       ],
       [
-        "INT-GEST",
-        0.13
+        "EXP-2026-0157",
+        0.01
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0120 Textil Mariñán - Concurso» (34 min)",
       "Menciona a «Textil Mariñán S.L.» (34 min)",
       "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (16 min)",
-      "81 de 91 min con señales directas de este expediente",
-      "Incluye 1 interrupción/es breve/s de otros asuntos"
+      "Contexto: continúa el trabajo de Textil Mariñán S.L. de los minutos anteriores (19 min)",
+      "88 de 91 min con señales directas de este expediente"
     ],
     "descripcion": "Análisis de «Informe administracion concursal»; Llamada con el cliente; Análisis de «Balance situacion».",
     "eventos": [
@@ -1245,33 +1193,35 @@
     "inicio": "2026-11-12T18:40:00",
     "fin": "2026-11-12T19:02:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.671,
+    "confianza": 0.34,
     "alternativas": [
       [
         "EXP-2026-0142",
-        0.35
+        0.474
       ],
       [
         "EXP-2026-0165",
-        0.257
+        0.335
       ],
       [
         "EXP-2026-0157",
-        0.135
+        0.176
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (20 min)",
       "Menciona a «Distribuciones Meseta S.A.» (20 min)",
       "Palabras clave: «Meseta» (20 min)",
-      "20 de 22 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (2 min)",
+      "22 de 22 min con señales directas de este expediente",
+      "Duda con EXP-2026-0165 (33% del peso)"
     ],
     "descripcion": "Redacción/revisión de «Requerimiento previo pago»; Análisis de «Contrato distribucion 2023».",
     "eventos": [
       "ev00307",
       "ev00308"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
     "minutos": 22.0,
     "horas_facturables": 0.4
@@ -1281,25 +1231,26 @@
     "inicio": "2026-11-13T08:56:00",
     "fin": "2026-11-13T10:31:00",
     "expediente": "EXP-2026-0149",
-    "confianza": 0.839,
+    "confianza": 0.94,
     "alternativas": [
       [
         "EXP-2026-0149",
-        0.679
+        0.882
+      ],
+      [
+        "EXP-2026-0142",
+        0.053
       ],
       [
         "INT-GEST",
-        0.135
-      ],
-      [
-        "INT-FORM",
-        0.113
+        0.028
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0149 Láctea Miño - Recurso subvención» (34 min)",
       "Texto similar a la ficha del expediente (similitud 0.47) (34 min)",
       "Menciona a «Cooperativa Láctea do Miño» (34 min)",
+      "Contexto: continúa el trabajo de Cooperativa Láctea do Miño de los minutos anteriores (18 min)",
       "85 de 92 min con señales directas de este expediente",
       "Incluye 2 interrupción/es breve/s de otros asuntos"
     ],
@@ -1356,26 +1307,23 @@
     "inicio": "2026-11-13T12:11:00",
     "fin": "2026-11-13T13:49:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.853,
+    "confianza": 0.994,
     "alternativas": [
       [
         "EXP-2026-0171",
-        0.706
+        0.988
       ],
       [
-        "INT-FORM",
-        0.143
-      ],
-      [
-        "INT-GEST",
-        0.143
+        "EXP-2026-0157",
+        0.012
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (49 min)",
       "Menciona a «Grupo Hotelero Atlántico S.A.» (57 min)",
       "Historial: este archivo se imputó aquí 5 de 5 veces (41 min)",
-      "85 de 94 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Grupo Hotelero Atlántico S.A. de los minutos anteriores (7 min)",
+      "92 de 94 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción/revisión de «Q&A data room»; Llamada con el cliente; Correspondencia con el cliente.",
     "eventos": [
@@ -1400,19 +1348,19 @@
     "inicio": "2026-11-13T13:54:00",
     "fin": "2026-11-13T14:18:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.77,
+    "confianza": 0.91,
     "alternativas": [
       [
         "EXP-2026-0120",
-        0.548
+        0.827
       ],
       [
-        "INT-FORM",
-        0.169
+        "EXP-2026-0133",
+        0.144
       ],
       [
-        "INT-GEST",
-        0.169
+        "EXP-2026-0165",
+        0.029
       ]
     ],
     "explicacion": [
@@ -1436,25 +1384,26 @@
     "inicio": "2026-11-13T15:25:00",
     "fin": "2026-11-13T16:37:00",
     "expediente": "EXP-2026-0165",
-    "confianza": 0.859,
+    "confianza": 0.972,
     "alternativas": [
       [
         "EXP-2026-0165",
-        0.719
+        0.944
       ],
       [
-        "INT-FORM",
-        0.117
+        "EXP-2026-0149",
+        0.03
       ],
       [
-        "INT-GEST",
-        0.117
+        "EXP-2026-0157",
+        0.026
       ]
     ],
     "explicacion": [
       "Archivo guardado en la carpeta del expediente «2026-0165 Orzán - Inspección IVA» (20 min)",
       "Historial: este archivo se imputó aquí 2 de 2 veces (20 min)",
       "Texto similar a la ficha del expediente (similitud 0.60) (20 min)",
+      "Contexto: continúa el trabajo de Tecnologías Orzán S.L. de los minutos anteriores (21 min)",
       "69 de 70 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción de documentación; Redacción/revisión de «Respuesta requerimiento AEAT»; Correspondencia con el equipo.",
@@ -1476,27 +1425,23 @@
     "inicio": "2026-11-13T16:39:00",
     "fin": "2026-11-13T17:05:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.763,
+    "confianza": 0.699,
     "alternativas": [
       [
         "EXP-2026-0142",
-        0.526
+        0.629
       ],
       [
         "EXP-2026-0157",
-        0.337
-      ],
-      [
-        "INT-FORM",
-        0.068
+        0.371
       ]
     ],
     "explicacion": [
       "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (18 min)",
       "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (8 min)",
-      "Historial: jfernandez@riasaltas.example aparece en 7 de 11 actividades validadas de este expediente (18 min)",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (18 min)",
       "26 de 26 min con señales directas de este expediente",
-      "Duda con EXP-2026-0157 (34% del peso)"
+      "Duda con EXP-2026-0157 (37% del peso)"
     ],
     "descripcion": "Llamada con el cliente; Redacción/revisión de «Escrito aportacion documentos».",
     "eventos": [
@@ -1513,19 +1458,11 @@
     "inicio": "2026-11-13T17:07:00",
     "fin": "2026-11-13T17:25:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.89,
+    "confianza": 0.998,
     "alternativas": [
       [
         "EXP-2026-0120",
-        0.784
-      ],
-      [
-        "INT-FORM",
-        0.108
-      ],
-      [
-        "INT-GEST",
-        0.108
+        1.0
       ]
     ],
     "explicacion": [
@@ -1549,19 +1486,19 @@
     "inicio": "2026-11-13T17:25:00",
     "fin": "2026-11-13T17:29:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.878,
+    "confianza": 0.942,
     "alternativas": [
       [
         "EXP-2026-0157",
-        0.759
+        0.885
       ],
       [
         "INT-FORM",
-        0.124
+        0.063
       ],
       [
         "INT-GEST",
-        0.118
+        0.052
       ]
     ],
     "explicacion": [
@@ -1611,19 +1548,19 @@
     "inicio": "2026-11-13T17:50:00",
     "fin": "2026-11-13T18:50:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.871,
+    "confianza": 0.977,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.743
+        0.955
       ],
       [
-        "INT-FORM",
-        0.111
+        "EXP-2026-0120",
+        0.036
       ],
       [
-        "INT-GEST",
-        0.111
+        "EXP-2026-0165",
+        0.01
       ]
     ],
     "explicacion": [

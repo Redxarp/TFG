@@ -22,6 +22,9 @@ class ReglasExpedientes:
     def __init__(self, expedientes: list[Expediente], dominio_despacho: str = "vento.example"):
         self.expedientes = {e.id: e for e in expedientes}
         self.dominio_despacho = dominio_despacho
+        # El nombre del propio despacho aparece en todas partes (p. ej. «asouto@vento.example»
+        # en la bandeja de entrada), así que nunca puede servir como alias de un cliente.
+        self.nombre_despacho = dominio_despacho.split(".")[0].lower()
         self.por_referencia = {e.id.split("-", 1)[-1]: e.id for e in expedientes if e.id.startswith("EXP-")}
         self.por_carpeta = {normalizar(e.carpeta): e.id for e in expedientes if e.carpeta}
         self.por_contacto: dict[str, set[str]] = defaultdict(set)
@@ -38,7 +41,8 @@ class ReglasExpedientes:
                 self.por_companero[c.lower()].add(e.id)
             for nombre in filter(None, [e.cliente, e.contraparte]):
                 for a in self._alias(nombre):
-                    self.alias.setdefault(a, (e.id, nombre))
+                    if self.nombre_despacho not in a:
+                        self.alias.setdefault(a, (e.id, nombre))
             self.claves[e.id] = [
                 (re.compile(rf"\b{re.escape(normalizar(k))}\b"), k) for k in e.palabras_clave
             ]
@@ -47,7 +51,8 @@ class ReglasExpedientes:
         for e in expedientes:
             for nombre in filter(None, [e.cliente, e.contraparte]):
                 for a in self._alias(nombre):
-                    conteo[a].add(e.id)
+                    if self.nombre_despacho not in a:
+                        conteo[a].add(e.id)
         self.alias_ambiguos = {a: ids for a, ids in conteo.items() if len(ids) > 1}
 
     @staticmethod

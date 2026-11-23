@@ -29,7 +29,7 @@
     "inicio": "2026-11-09T10:18:00",
     "fin": "2026-11-09T11:33:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.54,
+    "confianza": 0.191,
     "alternativas": [
       [
         "EXP-2026-0157",
@@ -142,28 +142,28 @@
   {
     "id": "p0006",
     "inicio": "2026-11-09T15:38:00",
-    "fin": "2026-11-09T17:58:00",
+    "fin": "2026-11-09T18:31:00",
     "expediente": "EXP-2026-0149",
-    "confianza": 0.8,
+    "confianza": 0.78,
     "alternativas": [
       [
         "EXP-2026-0149",
-        0.9
+        0.861
       ],
       [
         "INT-GEST",
-        0.056
+        0.066
       ],
       [
         "INT-FORM",
-        0.044
+        0.051
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.60) (45 min)",
-      "Texto similar a la ficha del expediente (similitud 0.51) (16 min)",
-      "Texto similar a la ficha del expediente (similitud 0.42) (16 min)",
-      "95 de 130 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Cooperativa Láctea do Miño de los minutos anteriores (37 min)",
+      "Texto similar a la ficha del expediente (similitud 0.42) (22 min)",
+      "141 de 160 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción/revisión de «Recurso contencioso subvencion»; Redacción/revisión de «Escrito interposicion»; Análisis de «Expediente administrativo».",
     "eventos": [
@@ -180,65 +180,8 @@
       "ev00196",
       "ev00197",
       "ev00198",
-      "ev00199"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 140.0,
-    "horas_facturables": 2.4
-  },
-  {
-    "id": "p0007",
-    "inicio": "2026-11-09T17:58:00",
-    "fin": "2026-11-09T18:05:00",
-    "expediente": "EXP-2026-0157",
-    "confianza": 0.66,
-    "alternativas": [
-      [
-        "EXP-2026-0157",
-        1.0
-      ]
-    ],
-    "explicacion": [
-      "Texto similar a la ficha del expediente (similitud 0.21) (7 min)",
-      "7 de 7 min con señales directas de este expediente"
-    ],
-    "descripcion": "Correspondencia con el equipo.",
-    "eventos": [
-      "ev00200"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 7.0,
-    "horas_facturables": 0.2
-  },
-  {
-    "id": "p0008",
-    "inicio": "2026-11-09T18:05:00",
-    "fin": "2026-11-09T18:31:00",
-    "expediente": "EXP-2026-0149",
-    "confianza": 0.635,
-    "alternativas": [
-      [
-        "EXP-2026-0149",
-        0.57
-      ],
-      [
-        "INT-GEST",
-        0.242
-      ],
-      [
-        "INT-FORM",
-        0.188
-      ]
-    ],
-    "explicacion": [
-      "Texto similar a la ficha del expediente (similitud 0.42) (6 min)",
-      "Texto similar a la ficha del expediente (similitud 0.47) (3 min)",
-      "9 de 23 min con señales directas de este expediente"
-    ],
-    "descripcion": "Redacción/revisión de «Escrito interposicion»; Análisis de «Expediente administrativo»; Correspondencia con el cliente.",
-    "eventos": [
+      "ev00199",
+      "ev00200",
       "ev00201",
       "ev00202",
       "ev00203",
@@ -247,28 +190,29 @@
     ],
     "estado": "propuesto",
     "fuente": "motor",
-    "minutos": 26.0,
-    "horas_facturables": 0.5
+    "minutos": 173.0,
+    "horas_facturables": 2.9
   },
   {
-    "id": "p0009",
+    "id": "p0007",
     "inicio": "2026-11-09T18:48:00",
     "fin": "2026-11-09T19:18:00",
     "expediente": "EXP-2026-0157",
-    "confianza": 0.807,
+    "confianza": 0.813,
     "alternativas": [
       [
         "EXP-2026-0157",
-        0.915
+        0.927
       ],
       [
         "EXP-2026-0171",
-        0.085
+        0.073
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.55) (22 min)",
-      "22 de 29 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (7 min)",
+      "29 de 29 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción/revisión de «Contrato suministro RiasAltas»; Llamada con el cliente.",
     "eventos": [
@@ -281,7 +225,7 @@
     "horas_facturables": 0.5
   },
   {
-    "id": "p0010",
+    "id": "p0008",
     "inicio": "2026-11-10T09:13:00",
     "fin": "2026-11-10T09:43:00",
     "expediente": "EXP-2026-0133",
@@ -306,7 +250,7 @@
     "horas_facturables": 0.5
   },
   {
-    "id": "p0011",
+    "id": "p0009",
     "inicio": "2026-11-10T09:57:00",
     "fin": "2026-11-10T10:17:00",
     "expediente": "EXP-2026-0165",
@@ -341,7 +285,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0012",
+    "id": "p0010",
     "inicio": "2026-11-10T10:17:00",
     "fin": "2026-11-10T11:27:00",
     "expediente": "EXP-2026-0171",
@@ -376,7 +320,7 @@
     "horas_facturables": 1.2
   },
   {
-    "id": "p0013",
+    "id": "p0011",
     "inicio": "2026-11-10T12:46:00",
     "fin": "2026-11-10T14:05:00",
     "expediente": "EXP-2026-0157",
@@ -414,7 +358,7 @@
     "horas_facturables": 1.4
   },
   {
-    "id": "p0014",
+    "id": "p0012",
     "inicio": "2026-11-10T15:29:00",
     "fin": "2026-11-10T16:02:00",
     "expediente": "EXP-2026-0171",
@@ -446,11 +390,11 @@
     "horas_facturables": 0.6
   },
   {
-    "id": "p0015",
+    "id": "p0013",
     "inicio": "2026-11-10T16:07:00",
     "fin": "2026-11-10T17:47:00",
     "expediente": "EXP-2026-0142",
-    "confianza": 0.85,
+    "confianza": 0.86,
     "alternativas": [
       [
         "EXP-2026-0142",
@@ -459,9 +403,9 @@
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.57) (15 min)",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (17 min)",
       "Texto similar a la ficha del expediente (similitud 0.48) (7 min)",
-      "Texto similar a la ficha del expediente (similitud 0.36) (6 min)",
-      "28 de 99 min con señales directas de este expediente"
+      "39 de 99 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción de documentación; Análisis de «Facturas impagadas Meseta»; Análisis de «Decreto admision demanda».",
     "eventos": [
@@ -478,35 +422,96 @@
     "horas_facturables": 1.7
   },
   {
-    "id": "p0016",
+    "id": "p0014",
     "inicio": "2026-11-10T17:48:00",
-    "fin": "2026-11-10T18:56:00",
+    "fin": "2026-11-10T18:30:00",
     "expediente": "EXP-2026-0171",
-    "confianza": 0.78,
+    "confianza": 0.316,
     "alternativas": [
       [
         "EXP-2026-0171",
-        1.0
+        0.583
+      ],
+      [
+        "EXP-2026-0142",
+        0.417
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.37) (23 min)",
-      "Texto similar a la ficha del expediente (similitud 0.22) (7 min)",
-      "Texto similar a la ficha del expediente (similitud 0.31) (5 min)",
-      "35 de 66 min con señales directas de este expediente"
+      "23 de 42 min con señales directas de este expediente",
+      "Duda con EXP-2026-0142 (42% del peso)"
     ],
-    "descripcion": "Redacción/revisión de «Informe due diligence legal»; Llamada con el cliente; Análisis de «Balance situacion».",
+    "descripcion": "Redacción/revisión de «Informe due diligence legal»; Llamada con el cliente.",
     "eventos": [
       "ev00236",
-      "ev00237",
-      "ev00238",
+      "ev00237"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 42.0,
+    "horas_facturables": 0.7
+  },
+  {
+    "id": "p0015",
+    "inicio": "2026-11-10T18:31:00",
+    "fin": "2026-11-10T18:38:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.142,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.545
+      ],
+      [
+        "EXP-2026-0171",
+        0.455
+      ]
+    ],
+    "explicacion": [
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (7 min)",
+      "7 de 7 min con señales directas de este expediente",
+      "Duda con EXP-2026-0171 (46% del peso)"
+    ],
+    "descripcion": "Correspondencia con el equipo.",
+    "eventos": [
+      "ev00238"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 7.0,
+    "horas_facturables": 0.2
+  },
+  {
+    "id": "p0016",
+    "inicio": "2026-11-10T18:38:00",
+    "fin": "2026-11-10T18:56:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.124,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.537
+      ],
+      [
+        "EXP-2026-0142",
+        0.463
+      ]
+    ],
+    "explicacion": [
+      "Texto similar a la ficha del expediente (similitud 0.31) (5 min)",
+      "5 de 17 min con señales directas de este expediente",
+      "Duda con EXP-2026-0142 (46% del peso)"
+    ],
+    "descripcion": "Análisis de «Balance situacion»; Análisis de «Licencia actividad hotel».",
+    "eventos": [
       "ev00239",
       "ev00240"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
-    "minutos": 68.0,
-    "horas_facturables": 1.2
+    "minutos": 18.0,
+    "horas_facturables": 0.3
   },
   {
     "id": "p0017",
@@ -653,22 +658,22 @@
     "inicio": "2026-11-11T12:36:00",
     "fin": "2026-11-11T13:23:00",
     "expediente": "EXP-2026-0133",
-    "confianza": 0.822,
+    "confianza": 0.854,
     "alternativas": [
       [
         "EXP-2026-0133",
-        0.945
+        0.951
       ],
       [
         "EXP-2026-0098",
-        0.055
+        0.049
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.45) (16 min)",
       "Texto similar a la ficha del expediente (similitud 0.54) (11 min)",
-      "Texto similar a la ficha del expediente (similitud 0.41) (6 min)",
-      "34 de 46 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Lucía Ferreiro Castro de los minutos anteriores (13 min)",
+      "46 de 46 min con señales directas de este expediente"
     ],
     "descripcion": "Análisis de «Testamento Ferreiro»; Redacción/revisión de «Cuaderno particional Ferreiro»; Correspondencia con el cliente.",
     "eventos": [
@@ -687,41 +692,94 @@
   {
     "id": "p0023",
     "inicio": "2026-11-11T13:24:00",
-    "fin": "2026-11-11T14:15:00",
+    "fin": "2026-11-11T13:42:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.726,
+    "confianza": 0.348,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.866
+        0.589
       ],
       [
-        "EXP-2026-0120",
-        0.134
+        "EXP-2026-0133",
+        0.411
       ]
     ],
     "explicacion": [
-      "Texto similar a la ficha del expediente (similitud 0.19) (28 min)",
       "Texto similar a la ficha del expediente (similitud 0.39) (7 min)",
       "Texto similar a la ficha del expediente (similitud 0.35) (2 min)",
-      "9 de 49 min con señales directas de este expediente"
+      "9 de 18 min con señales directas de este expediente",
+      "Duda con EXP-2026-0133 (41% del peso)"
     ],
-    "descripcion": "Redacción/revisión de «Informe hechos disciplinarios»; Correspondencia con el cliente; Redacción de documentación.",
+    "descripcion": "Correspondencia con el cliente; Redacción de documentación.",
     "eventos": [
       "ev00260",
       "ev00261",
       "ev00262",
-      "ev00263",
-      "ev00264",
-      "ev00265"
+      "ev00263"
     ],
-    "estado": "propuesto",
+    "estado": "revisar",
     "fuente": "motor",
-    "minutos": 51.0,
-    "horas_facturables": 0.9
+    "minutos": 18.0,
+    "horas_facturables": 0.3
   },
   {
     "id": "p0024",
+    "inicio": "2026-11-11T13:43:00",
+    "fin": "2026-11-11T13:46:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.834,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Texto similar a la ficha del expediente (similitud 0.45) (3 min)",
+      "3 de 3 min con señales directas de este expediente"
+    ],
+    "descripcion": "Correspondencia con el cliente.",
+    "eventos": [
+      "ev00264"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 3.0,
+    "horas_facturables": 0.1
+  },
+  {
+    "id": "p0025",
+    "inicio": "2026-11-11T13:47:00",
+    "fin": "2026-11-11T14:15:00",
+    "expediente": "EXP-2026-0133",
+    "confianza": 0.297,
+    "alternativas": [
+      [
+        "EXP-2026-0133",
+        0.59
+      ],
+      [
+        "EXP-2026-0098",
+        0.41
+      ]
+    ],
+    "explicacion": [
+      "Contexto: continúa el trabajo de Lucía Ferreiro Castro de los minutos anteriores (28 min)",
+      "28 de 28 min con señales directas de este expediente",
+      "Duda con EXP-2026-0098 (41% del peso)"
+    ],
+    "descripcion": "Redacción/revisión de «Informe hechos disciplinarios».",
+    "eventos": [
+      "ev00265"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 28.0,
+    "horas_facturables": 0.5
+  },
+  {
+    "id": "p0026",
     "inicio": "2026-11-11T15:37:00",
     "fin": "2026-11-11T16:00:00",
     "expediente": null,
@@ -740,7 +798,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0025",
+    "id": "p0027",
     "inicio": "2026-11-11T16:01:00",
     "fin": "2026-11-11T17:01:00",
     "expediente": "INT-FORM",
@@ -765,7 +823,7 @@
     "horas_facturables": 1.0
   },
   {
-    "id": "p0026",
+    "id": "p0028",
     "inicio": "2026-11-11T18:25:00",
     "fin": "2026-11-11T19:26:00",
     "expediente": "EXP-2026-0133",
@@ -793,7 +851,7 @@
     "horas_facturables": 1.1
   },
   {
-    "id": "p0027",
+    "id": "p0029",
     "inicio": "2026-11-12T08:46:00",
     "fin": "2026-11-12T10:23:00",
     "expediente": "EXP-2026-0142",
@@ -808,6 +866,7 @@
       "Texto similar a la ficha del expediente (similitud 0.57) (15 min)",
       "Texto similar a la ficha del expediente (similitud 0.52) (11 min)",
       "Texto similar a la ficha del expediente (similitud 0.28) (5 min)",
+      "Contexto: continúa el trabajo de Conservas Rías Altas S.L. de los minutos anteriores (5 min)",
       "31 de 97 min con señales directas de este expediente"
     ],
     "descripcion": "Redacción de documentación; Llamada con el cliente; Análisis de «Facturas impagadas Meseta».",
@@ -825,7 +884,7 @@
     "horas_facturables": 1.7
   },
   {
-    "id": "p0028",
+    "id": "p0030",
     "inicio": "2026-11-12T10:38:00",
     "fin": "2026-11-12T11:16:00",
     "expediente": "EXP-2026-0142",
@@ -853,7 +912,7 @@
     "horas_facturables": 0.7
   },
   {
-    "id": "p0029",
+    "id": "p0031",
     "inicio": "2026-11-12T11:28:00",
     "fin": "2026-11-12T11:47:00",
     "expediente": "EXP-2026-0171",
@@ -878,7 +937,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0030",
+    "id": "p0032",
     "inicio": "2026-11-12T11:53:00",
     "fin": "2026-11-12T13:23:00",
     "expediente": "EXP-2026-0165",
@@ -903,7 +962,7 @@
     "horas_facturables": 1.5
   },
   {
-    "id": "p0031",
+    "id": "p0033",
     "inicio": "2026-11-12T13:35:00",
     "fin": "2026-11-12T14:01:00",
     "expediente": "EXP-2026-0157",
@@ -929,11 +988,11 @@
     "horas_facturables": 0.5
   },
   {
-    "id": "p0032",
+    "id": "p0034",
     "inicio": "2026-11-12T14:01:00",
     "fin": "2026-11-12T14:06:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.538,
+    "confianza": 0.209,
     "alternativas": [
       [
         "EXP-2026-0120",
@@ -960,7 +1019,7 @@
     "horas_facturables": 0.1
   },
   {
-    "id": "p0033",
+    "id": "p0035",
     "inicio": "2026-11-12T14:06:00",
     "fin": "2026-11-12T14:12:00",
     "expediente": "EXP-2026-0142",
@@ -985,7 +1044,7 @@
     "horas_facturables": 0.1
   },
   {
-    "id": "p0034",
+    "id": "p0036",
     "inicio": "2026-11-12T15:40:00",
     "fin": "2026-11-12T17:00:00",
     "expediente": "EXP-2026-0157",
@@ -1017,32 +1076,32 @@
     "horas_facturables": 1.4
   },
   {
-    "id": "p0035",
+    "id": "p0037",
     "inicio": "2026-11-12T17:01:00",
-    "fin": "2026-11-12T18:34:00",
+    "fin": "2026-11-12T19:02:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.784,
+    "confianza": 0.774,
     "alternativas": [
       [
         "EXP-2026-0120",
-        0.868
+        0.799
+      ],
+      [
+        "EXP-2026-0165",
+        0.111
       ],
       [
         "EXP-2026-0133",
-        0.104
-      ],
-      [
-        "INT-FORM",
-        0.015
+        0.061
       ]
     ],
     "explicacion": [
+      "Contexto: continúa el trabajo de Textil Mariñán S.L. de los minutos anteriores (55 min)",
       "Texto similar a la ficha del expediente (similitud 0.41) (25 min)",
       "Texto similar a la ficha del expediente (similitud 0.47) (11 min)",
-      "Texto similar a la ficha del expediente (similitud 0.37) (10 min)",
-      "53 de 91 min con señales directas de este expediente"
+      "91 de 113 min con señales directas de este expediente"
     ],
-    "descripcion": "Análisis de «Informe administracion concursal»; Llamada con el cliente; Análisis de «Balance situacion».",
+    "descripcion": "Redacción/revisión de «Requerimiento previo pago»; Análisis de «Informe administracion concursal»; Llamada con el cliente.",
     "eventos": [
       "ev00296",
       "ev00297",
@@ -1054,68 +1113,41 @@
       "ev00303",
       "ev00304",
       "ev00305",
-      "ev00306"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 93.0,
-    "horas_facturables": 1.6
-  },
-  {
-    "id": "p0036",
-    "inicio": "2026-11-12T18:40:00",
-    "fin": "2026-11-12T19:02:00",
-    "expediente": "EXP-2026-0165",
-    "confianza": 0.63,
-    "alternativas": [
-      [
-        "EXP-2026-0165",
-        0.907
-      ],
-      [
-        "EXP-2026-0157",
-        0.093
-      ]
-    ],
-    "explicacion": [
-      "Texto similar a la ficha del expediente (similitud 0.24) (20 min)",
-      "20 de 22 min con señales directas de este expediente"
-    ],
-    "descripcion": "Redacción/revisión de «Requerimiento previo pago»; Análisis de «Contrato distribucion 2023».",
-    "eventos": [
+      "ev00306",
       "ev00307",
       "ev00308"
     ],
     "estado": "propuesto",
     "fuente": "motor",
-    "minutos": 22.0,
-    "horas_facturables": 0.4
+    "minutos": 121.0,
+    "horas_facturables": 2.1
   },
   {
-    "id": "p0037",
+    "id": "p0038",
     "inicio": "2026-11-13T08:56:00",
     "fin": "2026-11-13T10:31:00",
     "expediente": "EXP-2026-0149",
-    "confianza": 0.819,
+    "confianza": 0.843,
     "alternativas": [
       [
         "EXP-2026-0149",
-        0.938
+        0.941
       ],
       [
         "INT-GEST",
-        0.03
+        0.028
       ],
       [
         "EXP-2026-0142",
-        0.022
+        0.021
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.60) (34 min)",
       "Texto similar a la ficha del expediente (similitud 0.42) (18 min)",
       "Texto similar a la ficha del expediente (similitud 0.47) (13 min)",
-      "85 de 92 min con señales directas de este expediente",
+      "Contexto: continúa el trabajo de Cooperativa Láctea do Miño de los minutos anteriores (12 min)",
+      "88 de 92 min con señales directas de este expediente",
       "Incluye 2 interrupción/es breve/s de otros asuntos"
     ],
     "descripcion": "Redacción/revisión de «Recurso contencioso subvencion»; Correspondencia con el cliente; Análisis de «Expediente administrativo».",
@@ -1140,7 +1172,7 @@
     "horas_facturables": 1.6
   },
   {
-    "id": "p0038",
+    "id": "p0039",
     "inicio": "2026-11-13T10:33:00",
     "fin": "2026-11-13T12:03:00",
     "expediente": "EXP-2026-0098",
@@ -1165,7 +1197,7 @@
     "horas_facturables": 1.5
   },
   {
-    "id": "p0039",
+    "id": "p0040",
     "inicio": "2026-11-13T12:11:00",
     "fin": "2026-11-13T13:49:00",
     "expediente": "EXP-2026-0171",
@@ -1201,7 +1233,7 @@
     "horas_facturables": 1.7
   },
   {
-    "id": "p0040",
+    "id": "p0041",
     "inicio": "2026-11-13T13:54:00",
     "fin": "2026-11-13T14:18:00",
     "expediente": "EXP-2026-0120",
@@ -1228,7 +1260,7 @@
     "horas_facturables": 0.4
   },
   {
-    "id": "p0041",
+    "id": "p0042",
     "inicio": "2026-11-13T15:25:00",
     "fin": "2026-11-13T17:18:00",
     "expediente": "EXP-2026-0165",
@@ -1265,63 +1297,40 @@
     "horas_facturables": 1.9
   },
   {
-    "id": "p0042",
+    "id": "p0043",
     "inicio": "2026-11-13T17:18:00",
-    "fin": "2026-11-13T17:25:00",
+    "fin": "2026-11-13T17:29:00",
     "expediente": "EXP-2026-0120",
-    "confianza": 0.807,
+    "confianza": 0.691,
     "alternativas": [
       [
         "EXP-2026-0120",
-        1.0
+        0.767
+      ],
+      [
+        "EXP-2026-0157",
+        0.16
+      ],
+      [
+        "INT-FORM",
+        0.039
       ]
     ],
     "explicacion": [
       "Texto similar a la ficha del expediente (similitud 0.41) (7 min)",
-      "7 de 7 min con señales directas de este expediente"
+      "Contexto: continúa el trabajo de Textil Mariñán S.L. de los minutos anteriores (3 min)",
+      "10 de 11 min con señales directas de este expediente"
     ],
-    "descripcion": "Análisis de «Informe administracion concursal».",
+    "descripcion": "Análisis de «Informe administracion concursal»; Correspondencia con el equipo.",
     "eventos": [
-      "ev00344"
-    ],
-    "estado": "propuesto",
-    "fuente": "motor",
-    "minutos": 7.0,
-    "horas_facturables": 0.2
-  },
-  {
-    "id": "p0043",
-    "inicio": "2026-11-13T17:25:00",
-    "fin": "2026-11-13T17:29:00",
-    "expediente": "EXP-2026-0157",
-    "confianza": 0.533,
-    "alternativas": [
-      [
-        "EXP-2026-0157",
-        0.684
-      ],
-      [
-        "INT-FORM",
-        0.166
-      ],
-      [
-        "INT-GEST",
-        0.15
-      ]
-    ],
-    "explicacion": [
-      "Texto similar a la ficha del expediente (similitud 0.25) (3 min)",
-      "3 de 4 min con señales directas de este expediente"
-    ],
-    "descripcion": "Correspondencia con el cliente.",
-    "eventos": [
+      "ev00344",
       "ev00345",
       "ev00346"
     ],
-    "estado": "revisar",
+    "estado": "propuesto",
     "fuente": "motor",
-    "minutos": 4.0,
-    "horas_facturables": 0.1
+    "minutos": 11.0,
+    "horas_facturables": 0.2
   },
   {
     "id": "p0044",
@@ -1353,22 +1362,22 @@
     "inicio": "2026-11-13T17:50:00",
     "fin": "2026-11-13T18:50:00",
     "expediente": "EXP-2026-0098",
-    "confianza": 0.829,
+    "confianza": 0.841,
     "alternativas": [
       [
         "EXP-2026-0098",
-        0.958
+        0.97
       ],
       [
         "EXP-2026-0120",
-        0.042
+        0.03
       ]
     ],
     "explicacion": [
+      "Contexto: continúa el trabajo de Naviera Breogán S.A. de los minutos anteriores (36 min)",
       "Texto similar a la ficha del expediente (similitud 0.61) (16 min)",
       "Texto similar a la ficha del expediente (similitud 0.35) (12 min)",
-      "Texto similar a la ficha del expediente (similitud 0.19) (17 min)",
-      "28 de 58 min con señales directas de este expediente",
+      "52 de 58 min con señales directas de este expediente",
       "Incluye 1 interrupción/es breve/s de otros asuntos"
     ],
     "descripcion": "Redacción/revisión de «Papeleta conciliacion respuesta»; Investigación jurídica (despido disciplinario alta dirección RD 1382/1985); Correspondencia con el cliente.",

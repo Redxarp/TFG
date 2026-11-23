@@ -153,3 +153,28 @@ def test_refinar_solo_bloques_dudosos_y_sin_datos_personales():
     assert "jf@" not in llm.mensajes[0]
     assert salida[0].expediente == "EXP-2026-0002" and salida[0].fuente == "llm"
     assert salida[1].fuente == "motor"
+
+
+# ------------------------------------------------------------------ mejoras tras el análisis de errores
+
+def test_nombre_del_despacho_no_es_alias_de_cliente():
+    exps = EXPS + [Expediente(id="INT-GEST", cliente="Vento (interno)", asunto="Gestión", materia="Interno", facturable=False)]
+    evid = ReglasExpedientes(exps).evidencias(ev(1, 0, 2, "Bandeja de entrada - asouto@vento.example - Outlook", tipo="generico"))
+    assert evid == []
+
+
+def test_contexto_desempata_contacto_compartido():
+    carpeta = "C:\\OneDrive\\Expedientes\\2026-0002 Rías Altas - Contratos\\"
+    eventos = [
+        ev(1, 0, 20, "Contrato.docx - Word", ruta=carpeta + "Contrato.docx"),
+        ev(2, 20, 12, "Llamada de Teams con jf", tipo="llamada", participantes=["jf@riasaltas.example"]),
+    ]
+    con = MotorImputacion(EXPS, "reglas").proponer(eventos)
+    assert [b.expediente for b in con] == ["EXP-2026-0002"]
+    assert any("Contexto" in linea for linea in con[0].explicacion)
+
+
+def test_empate_no_sale_como_seguro():
+    eventos = [ev(1, 0, 15, "Llamada de Teams con jf", tipo="llamada", participantes=["jf@riasaltas.example"])]
+    b = MotorImputacion(EXPS, "reglas").proponer(eventos)[0]
+    assert b.estado == "revisar" and b.confianza < 0.1

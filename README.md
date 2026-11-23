@@ -40,10 +40,12 @@ imputacion experimento --llm openai
    - **Similitud semántica**: TF-IDF de caracteres y palabras contra la ficha del expediente.
    - **Historial**: lo aprendido de los bloques ya validados (documentos, interlocutores, títulos).
 2. **Sesionizar** por huecos de inactividad (más de 10 min) y reuniones.
-3. **Segmentar**: absorber interrupciones breves, heredar el contexto en ventanas genéricas y agrupar.
-4. **Agregar** cada bloque y obtener expediente, confianza, alternativas, explicación, descripción
+3. **Contexto**: si una pista es débil o hay empate, pesa el último expediente claro de la sesión.
+4. **Segmentar**: absorber interrupciones breves, heredar el contexto en ventanas genéricas y agrupar.
+5. **Agregar** cada bloque y obtener expediente, confianza, alternativas, explicación, descripción
    facturable y horas en unidades de 0,1 h.
-5. *(Opcional)* **LLM** solo para bloques de confianza baja, con correos seudonimizados.
+   La confianza baja si el segundo candidato está cerca, para que los empates nunca salgan como seguros.
+6. *(Opcional)* **LLM** solo para bloques de confianza baja, con correos seudonimizados.
 
 ## Estructura
 
@@ -62,7 +64,7 @@ data/  results/         dataset y resultados generados
 ## Resultados actuales
 
 Ver [`results/informe.md`](results/informe.md) y [`docs/metricas_y_riesgos.md`](docs/metricas_y_riesgos.md).
-En resumen, con el modo híbrido sobre 5 datasets la precisión es de ~96 % de los minutos propuestos y
-la exactitud global de ~87 %. El límite principal es el trabajo sin rastro digital. Son cifras
+En resumen, con el modo híbrido sobre 5 datasets la precisión es de ~98 % de los minutos propuestos y
+la exactitud global de ~88 % (v0.2, tras la primera iteración de análisis de errores). El límite principal es el trabajo sin rastro digital. Son cifras
 **optimistas** por ser datos sintéticos: el documento de riesgos explica por qué y cómo validarlas
 con datos reales.
