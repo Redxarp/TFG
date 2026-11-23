@@ -1,0 +1,241 @@
+[
+  {
+    "id": "EXP-2026-0142",
+    "cliente": "Conservas Rías Altas S.L.",
+    "asunto": "Reclamación de cantidad contra distribuidor por facturas impagadas",
+    "materia": "Procesal civil",
+    "facturable": true,
+    "contraparte": "Distribuciones Meseta S.A.",
+    "dominio_cliente": "riasaltas.example",
+    "carpeta": "2026-0142 Rías Altas - Reclamación Meseta",
+    "contactos": [
+      "jfernandez@riasaltas.example",
+      "administracion@riasaltas.example"
+    ],
+    "equipo": [
+      "jvarela@vento.example",
+      "rgomez@vento.example"
+    ],
+    "palabras_clave": [
+      "demanda",
+      "reclamación de cantidad",
+      "juicio ordinario",
+      "facturas impagadas",
+      "monitorio",
+      "Meseta"
+    ]
+  },
+  {
+    "id": "EXP-2026-0157",
+    "cliente": "Conservas Rías Altas S.L.",
+    "asunto": "Revisión y renegociación de contratos de suministro",
+    "materia": "Mercantil",
+    "facturable": true,
+    "contraparte": null,
+    "dominio_cliente": "riasaltas.example",
+    "carpeta": "2026-0157 Rías Altas - Contratos suministro",
+    "contactos": [
+      "jfernandez@riasaltas.example",
+      "compras@riasaltas.example"
+    ],
+    "equipo": [
+      "mlopez@vento.example"
+    ],
+    "palabras_clave": [
+      "contrato de suministro",
+      "cláusula",
+      "penalización",
+      "renovación",
+      "proveedores",
+      "exclusividad"
+    ]
+  },
+  {
+    "id": "EXP-2026-0098",
+    "cliente": "Naviera Breogán S.A.",
+    "asunto": "Despido disciplinario de directivo",
+    "materia": "Laboral",
+    "facturable": true,
+    "contraparte": "Marcos Pereiro Lago",
+    "dominio_cliente": "navierabreogan.example",
+    "carpeta": "2026-0098 Naviera Breogán - Despido Pereiro",
+    "contactos": [
+      "rrhh@navierabreogan.example",
+      "director.general@navierabreogan.example"
+    ],
+    "equipo": [
+      "pcastro@vento.example"
+    ],
+    "palabras_clave": [
+      "despido disciplinario",
+      "carta de despido",
+      "conciliación",
+      "SMAC",
+      "indemnización",
+      "alta dirección"
+    ]
+  },
+  {
+    "id": "EXP-2026-0171",
+    "cliente": "Grupo Hotelero Atlántico S.A.",
+    "asunto": "Compraventa de hotel en Sanxenxo: due diligence y SPA",
+    "materia": "Mercantil / M&A",
+    "facturable": true,
+    "contraparte": "Inversiones Costa Verde S.L.",
+    "dominio_cliente": "ghatlantico.example",
+    "carpeta": "2026-0171 GH Atlántico - Compra hotel Sanxenxo",
+    "contactos": [
+      "cfo@ghatlantico.example",
+      "legal@ghatlantico.example"
+    ],
+    "equipo": [
+      "mlopez@vento.example",
+      "rgomez@vento.example"
+    ],
+    "palabras_clave": [
+      "due diligence",
+      "data room",
+      "SPA",
+      "compraventa",
+      "licencias",
+      "hotel",
+      "Sanxenxo"
+    ]
+  },
+  {
+    "id": "EXP-2026-0120",
+    "cliente": "Textil Mariñán S.L.",
+    "asunto": "Concurso de acreedores y plan de reestructuración",
+    "materia": "Concursal",
+    "facturable": true,
+    "contraparte": null,
+    "dominio_cliente": "textilmarinan.example",
+    "carpeta": "2026-0120 Textil Mariñán - Concurso",
+    "contactos": [
+      "gerencia@textilmarinan.example"
+    ],
+    "equipo": [
+      "jvarela@vento.example"
+    ],
+    "palabras_clave": [
+      "concurso de acreedores",
+      "administración concursal",
+      "masa activa",
+      "plan de reestructuración",
+      "créditos",
+      "insolvencia"
+    ]
+  },
+  {
+    "id": "EXP-2026-0133",
+    "cliente": "Lucía Ferreiro Castro",
+    "asunto": "Herencia y partición de bienes",
+    "materia": "Civil / Sucesiones",
+    "facturable": true,
+    "contraparte": "Hermanos Ferreiro Castro",
+    "dominio_cliente": null,
+    "carpeta": "2026-0133 Ferreiro - Herencia",
+    "contactos": [
+      "lucia.ferreiro@correo.example"
+    ],
+    "equipo": [],
+    "palabras_clave": [
+      "testamento",
+      "herencia",
+      "partición",
+      "legítima",
+      "notaría",
+      "cuaderno particional"
+    ]
+  },
+  {
+    "id": "EXP-2026-0165",
+    "cliente": "Tecnologías Orzán S.L.",
+    "asunto": "Inspección tributaria de IVA",
+    "materia": "Fiscal",
+    "facturable": true,
+    "contraparte": "AEAT",
+    "dominio_cliente": "orzantech.example",
+    "carpeta": "2026-0165 Orzán - Inspección IVA",
+    "contactos": [
+      "finanzas@orzantech.example"
+    ],
+    "equipo": [
+      "lnovo@vento.example"
+    ],
+    "palabras_clave": [
+      "inspección",
+      "IVA",
+      "AEAT",
+      "requerimiento",
+      "acta",
+      "alegaciones",
+      "deducciones"
+    ]
+  },
+  {
+    "id": "EXP-2026-0149",
+    "cliente": "Cooperativa Láctea do Miño",
+    "asunto": "Recurso contencioso-administrativo por reintegro de subvención",
+    "materia": "Administrativo",
+    "facturable": true,
+    "contraparte": "Administración autonómica",
+    "dominio_cliente": "lacteamino.example",
+    "carpeta": "2026-0149 Láctea Miño - Recurso subvención",
+    "contactos": [
+      "presidencia@lacteamino.example"
+    ],
+    "equipo": [
+      "jvarela@vento.example"
+    ],
+    "palabras_clave": [
+      "recurso",
+      "contencioso-administrativo",
+      "subvención",
+      "reintegro",
+      "resolución",
+      "PAC"
+    ]
+  },
+  {
+    "id": "INT-FORM",
+    "cliente": "Vento (interno)",
+    "asunto": "Formación y gestión del conocimiento",
+    "materia": "Interno",
+    "facturable": false,
+    "contraparte": null,
+    "dominio_cliente": null,
+    "carpeta": null,
+    "contactos": [],
+    "equipo": [],
+    "palabras_clave": [
+      "formación",
+      "webinar",
+      "sesión formativa",
+      "novedades legislativas",
+      "curso"
+    ]
+  },
+  {
+    "id": "INT-GEST",
+    "cliente": "Vento (interno)",
+    "asunto": "Gestión interna del despacho",
+    "materia": "Interno",
+    "facturable": false,
+    "contraparte": null,
+    "dominio_cliente": null,
+    "carpeta": null,
+    "contactos": [],
+    "equipo": [
+      "secretaria@vento.example"
+    ],
+    "palabras_clave": [
+      "comité",
+      "reunión de área",
+      "circular interna",
+      "evaluación",
+      "imputación de horas",
+      "objetivos"
+    ]
+  }
+]

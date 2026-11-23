@@ -1,0 +1,1621 @@
+[
+  {
+    "id": "p0001",
+    "inicio": "2026-11-09T09:31:00",
+    "fin": "2026-11-09T10:16:00",
+    "expediente": "INT-GEST",
+    "confianza": 0.315,
+    "alternativas": [
+      [
+        "INT-GEST",
+        0.28
+      ],
+      [
+        "EXP-2026-0098",
+        0.24
+      ],
+      [
+        "EXP-2026-0157",
+        0.12
+      ]
+    ],
+    "explicacion": [
+      "Palabras clave: «comité» (45 min)",
+      "45 de 45 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Comité semanal área procesal-mercantil.",
+    "eventos": [
+      "ev00176"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 45.0,
+    "horas_facturables": 0.8
+  },
+  {
+    "id": "p0002",
+    "inicio": "2026-11-09T10:18:00",
+    "fin": "2026-11-09T11:33:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.588,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.5
+      ],
+      [
+        "EXP-2026-0157",
+        0.5
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (75 min)",
+      "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (75 min)",
+      "75 de 75 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (50% del peso)"
+    ],
+    "descripcion": "Reunión: Preparación audiencia previa Rías Altas.",
+    "eventos": [
+      "ev00177"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 75.0,
+    "horas_facturables": 1.3
+  },
+  {
+    "id": "p0003",
+    "inicio": "2026-11-09T11:44:00",
+    "fin": "2026-11-09T12:20:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.799,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.603
+      ],
+      [
+        "INT-FORM",
+        0.198
+      ],
+      [
+        "INT-GEST",
+        0.198
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (30 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (30 min)",
+      "Palabras clave: «hotel», «Sanxenxo» (30 min)",
+      "36 de 36 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Análisis de «Licencia actividad hotel».",
+    "eventos": [
+      "ev00178",
+      "ev00179"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 36.0,
+    "horas_facturables": 0.6
+  },
+  {
+    "id": "p0004",
+    "inicio": "2026-11-09T12:24:00",
+    "fin": "2026-11-09T13:14:00",
+    "expediente": "EXP-2026-0098",
+    "confianza": 0.947,
+    "alternativas": [
+      [
+        "EXP-2026-0098",
+        0.901
+      ],
+      [
+        "INT-FORM",
+        0.05
+      ],
+      [
+        "INT-GEST",
+        0.05
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor rrhh@navierabreogan.example, contacto de Naviera Breogán S.A. (33 min)",
+      "Interlocutor director.general@navierabreogan.example, contacto de Naviera Breogán S.A. (8 min)",
+      "Archivo guardado en la carpeta del expediente «2026-0098 Naviera Breogán - Despido Pereiro» (7 min)",
+      "48 de 49 min con señales directas de este expediente"
+    ],
+    "descripcion": "Llamada con el cliente; Correspondencia con el cliente; Análisis de «Contrato alta direccion Pereiro».",
+    "eventos": [
+      "ev00180",
+      "ev00181",
+      "ev00182",
+      "ev00183",
+      "ev00184",
+      "ev00185"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 50.0,
+    "horas_facturables": 0.9
+  },
+  {
+    "id": "p0005",
+    "inicio": "2026-11-09T15:38:00",
+    "fin": "2026-11-09T18:31:00",
+    "expediente": "EXP-2026-0149",
+    "confianza": 0.803,
+    "alternativas": [
+      [
+        "EXP-2026-0149",
+        0.612
+      ],
+      [
+        "INT-FORM",
+        0.19
+      ],
+      [
+        "INT-GEST",
+        0.19
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0149 Láctea Miño - Recurso subvención» (123 min)",
+      "Menciona a «Cooperativa Láctea do Miño» (123 min)",
+      "Palabras clave: «recurso», «subvención» (107 min)",
+      "146 de 160 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Recurso contencioso subvencion»; Redacción/revisión de «Escrito interposicion»; Análisis de «Expediente administrativo».",
+    "eventos": [
+      "ev00186",
+      "ev00187",
+      "ev00188",
+      "ev00189",
+      "ev00190",
+      "ev00191",
+      "ev00192",
+      "ev00193",
+      "ev00194",
+      "ev00195",
+      "ev00196",
+      "ev00197",
+      "ev00198",
+      "ev00199",
+      "ev00200",
+      "ev00201",
+      "ev00202",
+      "ev00203",
+      "ev00204",
+      "ev00205"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 173.0,
+    "horas_facturables": 2.9
+  },
+  {
+    "id": "p0006",
+    "inicio": "2026-11-09T18:48:00",
+    "fin": "2026-11-09T19:10:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.425,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.5
+      ],
+      [
+        "EXP-2026-0157",
+        0.5
+      ]
+    ],
+    "explicacion": [
+      "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (22 min)",
+      "22 de 22 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (50% del peso)"
+    ],
+    "descripcion": "Redacción/revisión de «Contrato suministro RiasAltas».",
+    "eventos": [
+      "ev00206"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 22.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0007",
+    "inicio": "2026-11-09T19:11:00",
+    "fin": "2026-11-09T19:18:00",
+    "expediente": "EXP-2026-0157",
+    "confianza": 0.95,
+    "alternativas": [
+      [
+        "EXP-2026-0157",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (7 min)",
+      "7 de 7 min con señales directas de este expediente"
+    ],
+    "descripcion": "Llamada con el cliente.",
+    "eventos": [
+      "ev00207"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 7.0,
+    "horas_facturables": 0.2
+  },
+  {
+    "id": "p0008",
+    "inicio": "2026-11-10T09:13:00",
+    "fin": "2026-11-10T09:43:00",
+    "expediente": "EXP-2026-0133",
+    "confianza": 0.982,
+    "alternativas": [
+      [
+        "EXP-2026-0133",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor lucia.ferreiro@correo.example, contacto de Lucía Ferreiro Castro (30 min)",
+      "Menciona a «Lucía Ferreiro Castro» (30 min)",
+      "30 de 30 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Reunión con Lucía Ferreiro.",
+    "eventos": [
+      "ev00208"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 30.0,
+    "horas_facturables": 0.5
+  },
+  {
+    "id": "p0009",
+    "inicio": "2026-11-10T09:57:00",
+    "fin": "2026-11-10T11:27:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.824,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.654
+      ],
+      [
+        "INT-FORM",
+        0.148
+      ],
+      [
+        "INT-GEST",
+        0.148
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (32 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (32 min)",
+      "Palabras clave: «SPA», «hotel», «Sanxenxo» (30 min)",
+      "70 de 89 min con señales directas de este expediente",
+      "Incluye 2 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Análisis de «Cuentas anuales vendedor»; Redacción/revisión de «SPA Hotel Sanxenxo»; Análisis de «Nota simple registral finca».",
+    "eventos": [
+      "ev00209",
+      "ev00210",
+      "ev00211",
+      "ev00212",
+      "ev00213",
+      "ev00214",
+      "ev00215",
+      "ev00216"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 90.0,
+    "horas_facturables": 1.5
+  },
+  {
+    "id": "p0010",
+    "inicio": "2026-11-10T12:46:00",
+    "fin": "2026-11-10T14:05:00",
+    "expediente": "EXP-2026-0157",
+    "confianza": 0.768,
+    "alternativas": [
+      [
+        "EXP-2026-0157",
+        0.539
+      ],
+      [
+        "EXP-2026-0142",
+        0.138
+      ],
+      [
+        "INT-FORM",
+        0.132
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0157 Rías Altas - Contratos suministro» (20 min)",
+      "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (20 min)",
+      "Contiene la referencia 2026-0157 (4 min)",
+      "37 de 76 min con señales directas de este expediente",
+      "Incluye 1 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Redacción de documentación; Análisis de «Contrato suministro vigente»; Investigación jurídica (cláusula penal contratos mercantiles moderación judicial).",
+    "eventos": [
+      "ev00217",
+      "ev00218",
+      "ev00219",
+      "ev00220",
+      "ev00221",
+      "ev00222",
+      "ev00223"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 79.0,
+    "horas_facturables": 1.4
+  },
+  {
+    "id": "p0011",
+    "inicio": "2026-11-10T15:29:00",
+    "fin": "2026-11-10T16:43:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.886,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.828
+      ],
+      [
+        "EXP-2026-0157",
+        0.172
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor cfo@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (7 min)",
+      "Interlocutor legal@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (6 min)",
+      "mlopez@vento.example está asignado al expediente (20 min)",
+      "13 de 67 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Correspondencia con el equipo; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00224",
+      "ev00225",
+      "ev00226",
+      "ev00227",
+      "ev00228",
+      "ev00229",
+      "ev00230",
+      "ev00231"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 74.0,
+    "horas_facturables": 1.3
+  },
+  {
+    "id": "p0012",
+    "inicio": "2026-11-10T16:44:00",
+    "fin": "2026-11-10T17:47:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.763,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.532
+      ],
+      [
+        "EXP-2026-0157",
+        0.156
+      ],
+      [
+        "INT-FORM",
+        0.156
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (46 min)",
+      "Menciona a «Distribuciones Meseta S.A.» (46 min)",
+      "Palabras clave: «Meseta» (31 min)",
+      "63 de 63 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Análisis de «Facturas impagadas Meseta»; Análisis de «Decreto admision demanda».",
+    "eventos": [
+      "ev00232",
+      "ev00233",
+      "ev00234",
+      "ev00235"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 63.0,
+    "horas_facturables": 1.1
+  },
+  {
+    "id": "p0013",
+    "inicio": "2026-11-10T17:48:00",
+    "fin": "2026-11-10T18:43:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.86,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.724
+      ],
+      [
+        "INT-FORM",
+        0.138
+      ],
+      [
+        "INT-GEST",
+        0.138
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (28 min)",
+      "Interlocutor legal@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (26 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (28 min)",
+      "54 de 54 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Informe due diligence legal»; Llamada con el cliente; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00236",
+      "ev00237",
+      "ev00238",
+      "ev00239"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 55.0,
+    "horas_facturables": 1.0
+  },
+  {
+    "id": "p0014",
+    "inicio": "2026-11-10T18:44:00",
+    "fin": "2026-11-10T19:04:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.81,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.63
+      ],
+      [
+        "INT-FORM",
+        0.185
+      ],
+      [
+        "INT-GEST",
+        0.185
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0120 Textil Mariñán - Concurso» (12 min)",
+      "Menciona a «Textil Mariñán S.L.» (12 min)",
+      "Palabras clave: «administración concursal» (7 min)",
+      "19 de 19 min con señales directas de este expediente"
+    ],
+    "descripcion": "Análisis de «Balance situacion»; Análisis de «Informe administracion concursal».",
+    "eventos": [
+      "ev00240",
+      "ev00241"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 20.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0015",
+    "inicio": "2026-11-11T08:58:00",
+    "fin": "2026-11-11T09:03:00",
+    "expediente": "EXP-2026-0165",
+    "confianza": 0.885,
+    "alternativas": [
+      [
+        "EXP-2026-0165",
+        0.825
+      ],
+      [
+        "EXP-2026-0120",
+        0.058
+      ],
+      [
+        "EXP-2026-0142",
+        0.058
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (3 min)",
+      "Palabras clave: «AEAT», «requerimiento» (3 min)",
+      "3 de 5 min con señales directas de este expediente"
+    ],
+    "descripcion": "Correspondencia con el cliente; Correspondencia con el equipo.",
+    "eventos": [
+      "ev00242",
+      "ev00243"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 5.0,
+    "horas_facturables": 0.1
+  },
+  {
+    "id": "p0016",
+    "inicio": "2026-11-11T09:04:00",
+    "fin": "2026-11-11T09:43:00",
+    "expediente": "EXP-2026-0133",
+    "confianza": 0.828,
+    "alternativas": [
+      [
+        "EXP-2026-0133",
+        0.662
+      ],
+      [
+        "INT-FORM",
+        0.169
+      ],
+      [
+        "INT-GEST",
+        0.169
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0133 Ferreiro - Herencia» (28 min)",
+      "Menciona a «Lucía Ferreiro Castro» (39 min)",
+      "Interlocutor lucia.ferreiro@correo.example, contacto de Lucía Ferreiro Castro (11 min)",
+      "39 de 39 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Calculo legitimas»; Llamada con el cliente.",
+    "eventos": [
+      "ev00244",
+      "ev00245"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 39.0,
+    "horas_facturables": 0.7
+  },
+  {
+    "id": "p0017",
+    "inicio": "2026-11-11T09:57:00",
+    "fin": "2026-11-11T11:12:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.767,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.623
+      ],
+      [
+        "INT-GEST",
+        0.24
+      ],
+      [
+        "EXP-2026-0142",
+        0.068
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (75 min)",
+      "jvarela@vento.example está asignado al expediente (75 min)",
+      "75 de 75 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Comité acreedores - plan reestructuración.",
+    "eventos": [
+      "ev00246"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 75.0,
+    "horas_facturables": 1.3
+  },
+  {
+    "id": "p0018",
+    "inicio": "2026-11-11T11:18:00",
+    "fin": "2026-11-11T12:32:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.828,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.661
+      ],
+      [
+        "INT-GEST",
+        0.176
+      ],
+      [
+        "INT-FORM",
+        0.163
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (44 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (59 min)",
+      "Palabras clave: «due diligence», «hotel», «Sanxenxo» (28 min)",
+      "69 de 73 min con señales directas de este expediente",
+      "Incluye 1 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Redacción/revisión de «Informe due diligence legal»; Análisis de «Licencia actividad hotel»; Investigación jurídica (licencia turística establecimiento hotelero Galicia).",
+    "eventos": [
+      "ev00247",
+      "ev00248",
+      "ev00249",
+      "ev00250",
+      "ev00251",
+      "ev00252",
+      "ev00253"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 74.0,
+    "horas_facturables": 1.3
+  },
+  {
+    "id": "p0019",
+    "inicio": "2026-11-11T12:36:00",
+    "fin": "2026-11-11T13:23:00",
+    "expediente": "EXP-2026-0133",
+    "confianza": 0.852,
+    "alternativas": [
+      [
+        "EXP-2026-0133",
+        0.709
+      ],
+      [
+        "INT-FORM",
+        0.145
+      ],
+      [
+        "INT-GEST",
+        0.145
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0133 Ferreiro - Herencia» (25 min)",
+      "Menciona a «Lucía Ferreiro Castro» (36 min)",
+      "Interlocutor lucia.ferreiro@correo.example, contacto de Lucía Ferreiro Castro (10 min)",
+      "46 de 46 min con señales directas de este expediente"
+    ],
+    "descripcion": "Análisis de «Testamento Ferreiro»; Redacción/revisión de «Cuaderno particional Ferreiro»; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00254",
+      "ev00255",
+      "ev00256",
+      "ev00257",
+      "ev00258",
+      "ev00259"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 47.0,
+    "horas_facturables": 0.8
+  },
+  {
+    "id": "p0020",
+    "inicio": "2026-11-11T13:24:00",
+    "fin": "2026-11-11T14:15:00",
+    "expediente": "EXP-2026-0098",
+    "confianza": 0.805,
+    "alternativas": [
+      [
+        "EXP-2026-0098",
+        0.612
+      ],
+      [
+        "INT-FORM",
+        0.173
+      ],
+      [
+        "INT-GEST",
+        0.173
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0098 Naviera Breogán - Despido Pereiro» (36 min)",
+      "Menciona a «Naviera Breogán S.A.» (36 min)",
+      "Interlocutor director.general@navierabreogan.example, contacto de Naviera Breogán S.A. (9 min)",
+      "45 de 49 min con señales directas de este expediente",
+      "Incluye 1 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Redacción/revisión de «Informe hechos disciplinarios»; Correspondencia con el cliente; Redacción de documentación.",
+    "eventos": [
+      "ev00260",
+      "ev00261",
+      "ev00262",
+      "ev00263",
+      "ev00264",
+      "ev00265"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 51.0,
+    "horas_facturables": 0.9
+  },
+  {
+    "id": "p0021",
+    "inicio": "2026-11-11T15:37:00",
+    "fin": "2026-11-11T16:00:00",
+    "expediente": "EXP-2026-0098",
+    "confianza": 0.788,
+    "alternativas": [
+      [
+        "EXP-2026-0098",
+        0.586
+      ],
+      [
+        "INT-FORM",
+        0.207
+      ],
+      [
+        "INT-GEST",
+        0.207
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0098 Naviera Breogán - Despido Pereiro» (23 min)",
+      "Menciona a «Naviera Breogán S.A.» (23 min)",
+      "23 de 23 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Informe hechos disciplinarios».",
+    "eventos": [
+      "ev00266"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 23.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0022",
+    "inicio": "2026-11-11T16:01:00",
+    "fin": "2026-11-11T17:01:00",
+    "expediente": "INT-FORM",
+    "confianza": 0.675,
+    "alternativas": [
+      [
+        "INT-FORM",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Palabras clave: «webinar» (60 min)",
+      "60 de 60 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Webinar: novedades de la Ley de Eficiencia de la Justicia.",
+    "eventos": [
+      "ev00267"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 60.0,
+    "horas_facturables": 1.0
+  },
+  {
+    "id": "p0023",
+    "inicio": "2026-11-11T18:25:00",
+    "fin": "2026-11-11T19:26:00",
+    "expediente": "EXP-2026-0133",
+    "confianza": 0.826,
+    "alternativas": [
+      [
+        "EXP-2026-0133",
+        0.658
+      ],
+      [
+        "INT-FORM",
+        0.171
+      ],
+      [
+        "INT-GEST",
+        0.171
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0133 Ferreiro - Herencia» (19 min)",
+      "Menciona a «Lucía Ferreiro Castro» (19 min)",
+      "Palabras clave: «herencia», «partición» (15 min)",
+      "34 de 60 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Calculo legitimas»; Investigación jurídica (partición herencia desacuerdo herederos).",
+    "eventos": [
+      "ev00268",
+      "ev00269",
+      "ev00270",
+      "ev00271"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 61.0,
+    "horas_facturables": 1.1
+  },
+  {
+    "id": "p0024",
+    "inicio": "2026-11-12T08:46:00",
+    "fin": "2026-11-12T10:23:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.76,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.527
+      ],
+      [
+        "EXP-2026-0157",
+        0.288
+      ],
+      [
+        "INT-FORM",
+        0.093
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (15 min)",
+      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (22 min)",
+      "Menciona a «Distribuciones Meseta S.A.» (15 min)",
+      "48 de 97 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Llamada con el cliente; Análisis de «Facturas impagadas Meseta».",
+    "eventos": [
+      "ev00272",
+      "ev00273",
+      "ev00274",
+      "ev00275",
+      "ev00276",
+      "ev00277"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 97.0,
+    "horas_facturables": 1.7
+  },
+  {
+    "id": "p0025",
+    "inicio": "2026-11-12T10:38:00",
+    "fin": "2026-11-12T11:16:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.766,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.539
+      ],
+      [
+        "EXP-2026-0157",
+        0.208
+      ],
+      [
+        "INT-FORM",
+        0.127
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (20 min)",
+      "Menciona a «Distribuciones Meseta S.A.» (20 min)",
+      "Palabras clave: «Meseta» (20 min)",
+      "35 de 37 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Escrito aportacion documentos»; Llamada con el cliente; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00278",
+      "ev00279",
+      "ev00280",
+      "ev00281"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 38.0,
+    "horas_facturables": 0.7
+  },
+  {
+    "id": "p0026",
+    "inicio": "2026-11-12T11:28:00",
+    "fin": "2026-11-12T11:47:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.791,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.587
+      ],
+      [
+        "INT-FORM",
+        0.207
+      ],
+      [
+        "INT-GEST",
+        0.207
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (19 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (19 min)",
+      "Palabras clave: «hotel», «Sanxenxo» (19 min)",
+      "19 de 19 min con señales directas de este expediente"
+    ],
+    "descripcion": "Análisis de «Licencia actividad hotel».",
+    "eventos": [
+      "ev00282"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 19.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0027",
+    "inicio": "2026-11-12T11:53:00",
+    "fin": "2026-11-12T13:23:00",
+    "expediente": "EXP-2026-0165",
+    "confianza": 0.992,
+    "alternativas": [
+      [
+        "EXP-2026-0165",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (90 min)",
+      "Menciona a «Tecnologías Orzán S.L.» (90 min)",
+      "Palabras clave: «alegaciones» (90 min)",
+      "90 de 90 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Revisión alegaciones con Orzán.",
+    "eventos": [
+      "ev00283"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 90.0,
+    "horas_facturables": 1.5
+  },
+  {
+    "id": "p0028",
+    "inicio": "2026-11-12T13:35:00",
+    "fin": "2026-11-12T14:01:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.5,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.5
+      ],
+      [
+        "EXP-2026-0157",
+        0.5
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
+      "13 de 26 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (50% del peso)"
+    ],
+    "descripcion": "Llamada con el cliente; Análisis de «Contrato distribucion 2023».",
+    "eventos": [
+      "ev00284",
+      "ev00285"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 26.0,
+    "horas_facturables": 0.5
+  },
+  {
+    "id": "p0029",
+    "inicio": "2026-11-12T14:01:00",
+    "fin": "2026-11-12T14:06:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.745,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.591
+      ],
+      [
+        "EXP-2026-0133",
+        0.409
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+      "3 de 5 min con señales directas de este expediente",
+      "Duda con EXP-2026-0133 (41% del peso)"
+    ],
+    "descripcion": "Correspondencia con el cliente; Correspondencia con el equipo.",
+    "eventos": [
+      "ev00286",
+      "ev00287"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 5.0,
+    "horas_facturables": 0.1
+  },
+  {
+    "id": "p0030",
+    "inicio": "2026-11-12T14:06:00",
+    "fin": "2026-11-12T14:12:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.753,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.698
+      ],
+      [
+        "EXP-2026-0157",
+        0.302
+      ]
+    ],
+    "explicacion": [
+      "Menciona a «Distribuciones Meseta S.A.» (6 min)",
+      "Palabras clave: «demanda», «Meseta» (6 min)",
+      "6 de 6 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (30% del peso)"
+    ],
+    "descripcion": "Redacción/revisión de «Demanda RiasAltas Meseta».",
+    "eventos": [
+      "ev00288"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 6.0,
+    "horas_facturables": 0.1
+  },
+  {
+    "id": "p0031",
+    "inicio": "2026-11-12T15:40:00",
+    "fin": "2026-11-12T16:25:00",
+    "expediente": "EXP-2026-0157",
+    "confianza": 0.719,
+    "alternativas": [
+      [
+        "EXP-2026-0157",
+        0.987
+      ],
+      [
+        "EXP-2026-0171",
+        0.013
+      ]
+    ],
+    "explicacion": [
+      "Palabras clave: «contrato de suministro», «exclusividad» (14 min)",
+      "Palabras clave: «cláusula» (15 min)",
+      "mlopez@vento.example está asignado al expediente (1 min)",
+      "29 de 44 min con señales directas de este expediente"
+    ],
+    "descripcion": "Investigación jurídica (cláusula penal contratos mercantiles moderación judicial); Análisis de «Condiciones generales proveedor»; Investigación jurídica (pacto de exclusividad contrato de suministro).",
+    "eventos": [
+      "ev00289",
+      "ev00290",
+      "ev00291",
+      "ev00292"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 45.0,
+    "horas_facturables": 0.8
+  },
+  {
+    "id": "p0032",
+    "inicio": "2026-11-12T16:25:00",
+    "fin": "2026-11-12T16:38:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.5,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.5
+      ],
+      [
+        "EXP-2026-0157",
+        0.5
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
+      "13 de 13 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (50% del peso)"
+    ],
+    "descripcion": "Llamada con el cliente.",
+    "eventos": [
+      "ev00293"
+    ],
+    "estado": "revisar",
+    "fuente": "motor",
+    "minutos": 13.0,
+    "horas_facturables": 0.3
+  },
+  {
+    "id": "p0033",
+    "inicio": "2026-11-12T16:38:00",
+    "fin": "2026-11-12T17:00:00",
+    "expediente": "EXP-2026-0157",
+    "confianza": 0.732,
+    "alternativas": [
+      [
+        "EXP-2026-0157",
+        0.483
+      ],
+      [
+        "EXP-2026-0142",
+        0.172
+      ],
+      [
+        "INT-FORM",
+        0.172
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0157 Rías Altas - Contratos suministro» (22 min)",
+      "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (22 min)",
+      "22 de 22 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Análisis de «Condiciones generales proveedor».",
+    "eventos": [
+      "ev00294",
+      "ev00295"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 22.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0034",
+    "inicio": "2026-11-12T17:01:00",
+    "fin": "2026-11-12T18:34:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.835,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.676
+      ],
+      [
+        "INT-FORM",
+        0.154
+      ],
+      [
+        "INT-GEST",
+        0.154
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0120 Textil Mariñán - Concurso» (34 min)",
+      "Menciona a «Textil Mariñán S.L.» (34 min)",
+      "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (16 min)",
+      "69 de 91 min con señales directas de este expediente",
+      "Incluye 1 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Análisis de «Informe administracion concursal»; Llamada con el cliente; Análisis de «Balance situacion».",
+    "eventos": [
+      "ev00296",
+      "ev00297",
+      "ev00298",
+      "ev00299",
+      "ev00300",
+      "ev00301",
+      "ev00302",
+      "ev00303",
+      "ev00304",
+      "ev00305",
+      "ev00306"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 93.0,
+    "horas_facturables": 1.6
+  },
+  {
+    "id": "p0035",
+    "inicio": "2026-11-12T18:40:00",
+    "fin": "2026-11-12T19:02:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.704,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.415
+      ],
+      [
+        "EXP-2026-0157",
+        0.146
+      ],
+      [
+        "EXP-2026-0165",
+        0.146
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (20 min)",
+      "Menciona a «Distribuciones Meseta S.A.» (20 min)",
+      "Palabras clave: «Meseta» (20 min)",
+      "20 de 22 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Requerimiento previo pago»; Análisis de «Contrato distribucion 2023».",
+    "eventos": [
+      "ev00307",
+      "ev00308"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 22.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0036",
+    "inicio": "2026-11-13T08:56:00",
+    "fin": "2026-11-13T10:31:00",
+    "expediente": "EXP-2026-0149",
+    "confianza": 0.822,
+    "alternativas": [
+      [
+        "EXP-2026-0149",
+        0.651
+      ],
+      [
+        "INT-GEST",
+        0.151
+      ],
+      [
+        "INT-FORM",
+        0.131
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0149 Láctea Miño - Recurso subvención» (34 min)",
+      "Menciona a «Cooperativa Láctea do Miño» (34 min)",
+      "Interlocutor presidencia@lacteamino.example, contacto de Cooperativa Láctea do Miño (24 min)",
+      "67 de 92 min con señales directas de este expediente",
+      "Incluye 2 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Redacción/revisión de «Recurso contencioso subvencion»; Correspondencia con el cliente; Análisis de «Expediente administrativo».",
+    "eventos": [
+      "ev00309",
+      "ev00310",
+      "ev00311",
+      "ev00312",
+      "ev00313",
+      "ev00314",
+      "ev00315",
+      "ev00316",
+      "ev00317",
+      "ev00318",
+      "ev00319",
+      "ev00320",
+      "ev00321"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 95.0,
+    "horas_facturables": 1.6
+  },
+  {
+    "id": "p0037",
+    "inicio": "2026-11-13T10:33:00",
+    "fin": "2026-11-13T12:03:00",
+    "expediente": "EXP-2026-0098",
+    "confianza": 0.972,
+    "alternativas": [
+      [
+        "EXP-2026-0098",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor rrhh@navierabreogan.example, contacto de Naviera Breogán S.A. (90 min)",
+      "Palabras clave: «conciliación», «SMAC» (90 min)",
+      "90 de 90 min con señales directas de este expediente"
+    ],
+    "descripcion": "Reunión: Preparación conciliación SMAC.",
+    "eventos": [
+      "ev00322"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 90.0,
+    "horas_facturables": 1.5
+  },
+  {
+    "id": "p0038",
+    "inicio": "2026-11-13T12:11:00",
+    "fin": "2026-11-13T13:49:00",
+    "expediente": "EXP-2026-0171",
+    "confianza": 0.845,
+    "alternativas": [
+      [
+        "EXP-2026-0171",
+        0.695
+      ],
+      [
+        "INT-FORM",
+        0.148
+      ],
+      [
+        "INT-GEST",
+        0.148
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0171 GH Atlántico - Compra hotel Sanxenxo» (49 min)",
+      "Menciona a «Grupo Hotelero Atlántico S.A.» (57 min)",
+      "Interlocutor legal@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (28 min)",
+      "85 de 94 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Q&A data room»; Llamada con el cliente; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00323",
+      "ev00324",
+      "ev00325",
+      "ev00326",
+      "ev00327",
+      "ev00328",
+      "ev00329",
+      "ev00330",
+      "ev00331",
+      "ev00332"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 98.0,
+    "horas_facturables": 1.7
+  },
+  {
+    "id": "p0039",
+    "inicio": "2026-11-13T13:54:00",
+    "fin": "2026-11-13T14:18:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.803,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.616
+      ],
+      [
+        "INT-FORM",
+        0.192
+      ],
+      [
+        "INT-GEST",
+        0.192
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0120 Textil Mariñán - Concurso» (20 min)",
+      "Menciona a «Textil Mariñán S.L.» (20 min)",
+      "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+      "23 de 23 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción/revisión de «Lista acreedores»; Correspondencia con el cliente.",
+    "eventos": [
+      "ev00333",
+      "ev00334"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 24.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0040",
+    "inicio": "2026-11-13T15:25:00",
+    "fin": "2026-11-13T16:37:00",
+    "expediente": "EXP-2026-0165",
+    "confianza": 0.838,
+    "alternativas": [
+      [
+        "EXP-2026-0165",
+        0.681
+      ],
+      [
+        "INT-FORM",
+        0.16
+      ],
+      [
+        "INT-GEST",
+        0.16
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0165 Orzán - Inspección IVA» (20 min)",
+      "Menciona a «Tecnologías Orzán S.L.» (20 min)",
+      "Palabras clave: «inspección», «IVA», «AEAT», «requerimiento» (20 min)",
+      "36 de 70 min con señales directas de este expediente"
+    ],
+    "descripcion": "Redacción de documentación; Redacción/revisión de «Respuesta requerimiento AEAT»; Correspondencia con el equipo.",
+    "eventos": [
+      "ev00335",
+      "ev00336",
+      "ev00337",
+      "ev00338",
+      "ev00339",
+      "ev00340"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 72.0,
+    "horas_facturables": 1.2
+  },
+  {
+    "id": "p0041",
+    "inicio": "2026-11-13T16:39:00",
+    "fin": "2026-11-13T17:05:00",
+    "expediente": "EXP-2026-0142",
+    "confianza": 0.743,
+    "alternativas": [
+      [
+        "EXP-2026-0142",
+        0.493
+      ],
+      [
+        "EXP-2026-0157",
+        0.344
+      ],
+      [
+        "INT-FORM",
+        0.082
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (18 min)",
+      "Archivo guardado en la carpeta del expediente «2026-0142 Rías Altas - Reclamación Meseta» (8 min)",
+      "Menciona a «Distribuciones Meseta S.A.» (8 min)",
+      "26 de 26 min con señales directas de este expediente",
+      "Duda con EXP-2026-0157 (34% del peso)"
+    ],
+    "descripcion": "Llamada con el cliente; Redacción/revisión de «Escrito aportacion documentos».",
+    "eventos": [
+      "ev00341",
+      "ev00342"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 26.0,
+    "horas_facturables": 0.5
+  },
+  {
+    "id": "p0042",
+    "inicio": "2026-11-13T17:07:00",
+    "fin": "2026-11-13T17:25:00",
+    "expediente": "EXP-2026-0120",
+    "confianza": 0.884,
+    "alternativas": [
+      [
+        "EXP-2026-0120",
+        0.775
+      ],
+      [
+        "INT-FORM",
+        0.113
+      ],
+      [
+        "INT-GEST",
+        0.113
+      ]
+    ],
+    "explicacion": [
+      "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (11 min)",
+      "Archivo guardado en la carpeta del expediente «2026-0120 Textil Mariñán - Concurso» (7 min)",
+      "Menciona a «Textil Mariñán S.L.» (7 min)",
+      "18 de 18 min con señales directas de este expediente"
+    ],
+    "descripcion": "Llamada con el cliente; Análisis de «Informe administracion concursal».",
+    "eventos": [
+      "ev00343",
+      "ev00344"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 18.0,
+    "horas_facturables": 0.3
+  },
+  {
+    "id": "p0043",
+    "inicio": "2026-11-13T17:25:00",
+    "fin": "2026-11-13T17:29:00",
+    "expediente": "EXP-2026-0157",
+    "confianza": 0.903,
+    "alternativas": [
+      [
+        "EXP-2026-0157",
+        0.81
+      ],
+      [
+        "INT-FORM",
+        0.095
+      ],
+      [
+        "INT-GEST",
+        0.095
+      ]
+    ],
+    "explicacion": [
+      "Contiene la referencia 2026-0157 (3 min)",
+      "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (3 min)",
+      "3 de 4 min con señales directas de este expediente"
+    ],
+    "descripcion": "Correspondencia con el cliente.",
+    "eventos": [
+      "ev00345",
+      "ev00346"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 4.0,
+    "horas_facturables": 0.1
+  },
+  {
+    "id": "p0044",
+    "inicio": "2026-11-13T17:30:00",
+    "fin": "2026-11-13T17:50:00",
+    "expediente": "INT-GEST",
+    "confianza": 0.675,
+    "alternativas": [
+      [
+        "INT-GEST",
+        1.0
+      ]
+    ],
+    "explicacion": [
+      "Palabras clave: «imputación de horas» (20 min)",
+      "20 de 20 min con señales directas de este expediente"
+    ],
+    "descripcion": "Trabajo sin descripción identificable",
+    "eventos": [
+      "ev00347"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 20.0,
+    "horas_facturables": 0.4
+  },
+  {
+    "id": "p0045",
+    "inicio": "2026-11-13T17:50:00",
+    "fin": "2026-11-13T18:50:00",
+    "expediente": "EXP-2026-0098",
+    "confianza": 0.839,
+    "alternativas": [
+      [
+        "EXP-2026-0098",
+        0.686
+      ],
+      [
+        "INT-FORM",
+        0.141
+      ],
+      [
+        "INT-GEST",
+        0.141
+      ]
+    ],
+    "explicacion": [
+      "Archivo guardado en la carpeta del expediente «2026-0098 Naviera Breogán - Despido Pereiro» (22 min)",
+      "Menciona a «Naviera Breogán S.A.» (22 min)",
+      "Palabras clave: «despido disciplinario», «alta dirección» (16 min)",
+      "50 de 58 min con señales directas de este expediente",
+      "Incluye 1 interrupción/es breve/s de otros asuntos"
+    ],
+    "descripcion": "Redacción/revisión de «Papeleta conciliacion respuesta»; Investigación jurídica (despido disciplinario alta dirección RD 1382/1985); Correspondencia con el cliente.",
+    "eventos": [
+      "ev00348",
+      "ev00349",
+      "ev00350",
+      "ev00351",
+      "ev00352",
+      "ev00353",
+      "ev00354",
+      "ev00355"
+    ],
+    "estado": "propuesto",
+    "fuente": "motor",
+    "minutos": 60.0,
+    "horas_facturables": 1.0
+  }
+]

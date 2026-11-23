@@ -1,0 +1,730 @@
+[
+  {
+    "id": "b0001",
+    "inicio": "2026-11-02T09:05:00",
+    "fin": "2026-11-02T09:30:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0002",
+    "inicio": "2026-11-02T09:44:00",
+    "fin": "2026-11-02T10:29:00",
+    "expediente": "INT-GEST",
+    "actividad": "comite",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0003",
+    "inicio": "2026-11-02T10:34:00",
+    "fin": "2026-11-02T11:48:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0004",
+    "inicio": "2026-11-02T11:53:00",
+    "fin": "2026-11-02T12:59:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0005",
+    "inicio": "2026-11-02T12:59:00",
+    "fin": "2026-11-02T13:52:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0006",
+    "inicio": "2026-11-02T15:09:00",
+    "fin": "2026-11-02T15:36:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0007",
+    "inicio": "2026-11-02T15:37:00",
+    "fin": "2026-11-02T15:57:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0008",
+    "inicio": "2026-11-02T16:11:00",
+    "fin": "2026-11-02T16:56:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0009",
+    "inicio": "2026-11-02T17:06:00",
+    "fin": "2026-11-02T17:36:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0010",
+    "inicio": "2026-11-02T17:37:00",
+    "fin": "2026-11-02T18:46:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0011",
+    "inicio": "2026-11-03T08:48:00",
+    "fin": "2026-11-03T09:21:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0012",
+    "inicio": "2026-11-03T09:23:00",
+    "fin": "2026-11-03T10:53:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0013",
+    "inicio": "2026-11-03T10:57:00",
+    "fin": "2026-11-03T12:02:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0014",
+    "inicio": "2026-11-03T12:07:00",
+    "fin": "2026-11-03T12:52:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0015",
+    "inicio": "2026-11-03T13:00:00",
+    "fin": "2026-11-03T13:59:00",
+    "expediente": "EXP-2026-0165",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0016",
+    "inicio": "2026-11-03T15:15:00",
+    "fin": "2026-11-03T16:45:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0017",
+    "inicio": "2026-11-03T16:48:00",
+    "fin": "2026-11-03T18:13:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0018",
+    "inicio": "2026-11-03T18:16:00",
+    "fin": "2026-11-03T18:45:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0019",
+    "inicio": "2026-11-04T08:51:00",
+    "fin": "2026-11-04T09:13:00",
+    "expediente": "EXP-2026-0165",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0020",
+    "inicio": "2026-11-04T09:16:00",
+    "fin": "2026-11-04T09:52:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0021",
+    "inicio": "2026-11-04T09:55:00",
+    "fin": "2026-11-04T10:17:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0022",
+    "inicio": "2026-11-04T10:17:00",
+    "fin": "2026-11-04T10:42:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0023",
+    "inicio": "2026-11-04T10:46:00",
+    "fin": "2026-11-04T12:26:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0024",
+    "inicio": "2026-11-04T12:31:00",
+    "fin": "2026-11-04T13:26:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0025",
+    "inicio": "2026-11-04T13:27:00",
+    "fin": "2026-11-04T14:12:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0026",
+    "inicio": "2026-11-04T15:36:00",
+    "fin": "2026-11-04T16:00:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0027",
+    "inicio": "2026-11-04T16:01:00",
+    "fin": "2026-11-04T17:01:00",
+    "expediente": "INT-FORM",
+    "actividad": "webinar",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0028",
+    "inicio": "2026-11-04T17:03:00",
+    "fin": "2026-11-04T17:41:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0029",
+    "inicio": "2026-11-04T17:41:00",
+    "fin": "2026-11-04T19:01:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0030",
+    "inicio": "2026-11-05T09:11:00",
+    "fin": "2026-11-05T10:29:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0031",
+    "inicio": "2026-11-05T10:33:00",
+    "fin": "2026-11-05T11:41:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0032",
+    "inicio": "2026-11-05T11:45:00",
+    "fin": "2026-11-05T12:11:00",
+    "expediente": "EXP-2026-0165",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0033",
+    "inicio": "2026-11-05T12:16:00",
+    "fin": "2026-11-05T12:53:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0034",
+    "inicio": "2026-11-05T12:55:00",
+    "fin": "2026-11-05T14:15:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0035",
+    "inicio": "2026-11-05T15:27:00",
+    "fin": "2026-11-05T15:47:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0036",
+    "inicio": "2026-11-05T16:07:00",
+    "fin": "2026-11-05T16:55:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0037",
+    "inicio": "2026-11-05T16:55:00",
+    "fin": "2026-11-05T17:22:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0038",
+    "inicio": "2026-11-05T17:25:00",
+    "fin": "2026-11-05T19:01:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0039",
+    "inicio": "2026-11-05T19:05:00",
+    "fin": "2026-11-05T19:15:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0040",
+    "inicio": "2026-11-06T08:56:00",
+    "fin": "2026-11-06T10:28:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "llamada telefónica (móvil)",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0041",
+    "inicio": "2026-11-06T10:48:00",
+    "fin": "2026-11-06T11:33:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0042",
+    "inicio": "2026-11-06T11:39:00",
+    "fin": "2026-11-06T12:05:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0043",
+    "inicio": "2026-11-06T12:05:00",
+    "fin": "2026-11-06T13:05:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0044",
+    "inicio": "2026-11-06T13:10:00",
+    "fin": "2026-11-06T14:05:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0045",
+    "inicio": "2026-11-06T15:12:00",
+    "fin": "2026-11-06T16:42:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0046",
+    "inicio": "2026-11-06T16:49:00",
+    "fin": "2026-11-06T17:30:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0047",
+    "inicio": "2026-11-06T17:34:00",
+    "fin": "2026-11-06T17:54:00",
+    "expediente": "INT-GEST",
+    "actividad": "imputacion",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0048",
+    "inicio": "2026-11-06T17:58:00",
+    "fin": "2026-11-06T18:45:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0049",
+    "inicio": "2026-11-09T09:14:00",
+    "fin": "2026-11-09T09:30:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0050",
+    "inicio": "2026-11-09T09:31:00",
+    "fin": "2026-11-09T10:16:00",
+    "expediente": "INT-GEST",
+    "actividad": "comite",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0051",
+    "inicio": "2026-11-09T10:18:00",
+    "fin": "2026-11-09T11:33:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0052",
+    "inicio": "2026-11-09T11:44:00",
+    "fin": "2026-11-09T12:20:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0053",
+    "inicio": "2026-11-09T12:24:00",
+    "fin": "2026-11-09T13:14:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0054",
+    "inicio": "2026-11-09T13:15:00",
+    "fin": "2026-11-09T14:02:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "llamada telefónica (móvil)",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0055",
+    "inicio": "2026-11-09T15:38:00",
+    "fin": "2026-11-09T17:08:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0056",
+    "inicio": "2026-11-09T17:13:00",
+    "fin": "2026-11-09T18:32:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0057",
+    "inicio": "2026-11-09T18:48:00",
+    "fin": "2026-11-09T19:18:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0058",
+    "inicio": "2026-11-10T09:13:00",
+    "fin": "2026-11-10T09:43:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0059",
+    "inicio": "2026-11-10T09:57:00",
+    "fin": "2026-11-10T11:27:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0060",
+    "inicio": "2026-11-10T11:31:00",
+    "fin": "2026-11-10T12:44:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0061",
+    "inicio": "2026-11-10T12:46:00",
+    "fin": "2026-11-10T14:05:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0062",
+    "inicio": "2026-11-10T15:29:00",
+    "fin": "2026-11-10T16:02:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0063",
+    "inicio": "2026-11-10T16:07:00",
+    "fin": "2026-11-10T17:47:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0064",
+    "inicio": "2026-11-10T17:48:00",
+    "fin": "2026-11-10T18:43:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0065",
+    "inicio": "2026-11-10T18:44:00",
+    "fin": "2026-11-10T19:04:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0066",
+    "inicio": "2026-11-11T08:58:00",
+    "fin": "2026-11-11T09:43:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0067",
+    "inicio": "2026-11-11T09:57:00",
+    "fin": "2026-11-11T11:12:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0068",
+    "inicio": "2026-11-11T11:18:00",
+    "fin": "2026-11-11T12:32:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0069",
+    "inicio": "2026-11-11T12:36:00",
+    "fin": "2026-11-11T13:23:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0070",
+    "inicio": "2026-11-11T13:24:00",
+    "fin": "2026-11-11T14:15:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0071",
+    "inicio": "2026-11-11T15:37:00",
+    "fin": "2026-11-11T16:00:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0072",
+    "inicio": "2026-11-11T16:01:00",
+    "fin": "2026-11-11T17:01:00",
+    "expediente": "INT-FORM",
+    "actividad": "webinar",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0073",
+    "inicio": "2026-11-11T17:06:00",
+    "fin": "2026-11-11T18:20:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "reunión presencial",
+    "sin_rastro": true
+  },
+  {
+    "id": "b0074",
+    "inicio": "2026-11-11T18:25:00",
+    "fin": "2026-11-11T19:26:00",
+    "expediente": "EXP-2026-0133",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0075",
+    "inicio": "2026-11-12T08:46:00",
+    "fin": "2026-11-12T10:23:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0076",
+    "inicio": "2026-11-12T10:38:00",
+    "fin": "2026-11-12T11:16:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0077",
+    "inicio": "2026-11-12T11:28:00",
+    "fin": "2026-11-12T11:48:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0078",
+    "inicio": "2026-11-12T11:53:00",
+    "fin": "2026-11-12T13:23:00",
+    "expediente": "EXP-2026-0165",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0079",
+    "inicio": "2026-11-12T13:35:00",
+    "fin": "2026-11-12T14:12:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0080",
+    "inicio": "2026-11-12T15:40:00",
+    "fin": "2026-11-12T17:00:00",
+    "expediente": "EXP-2026-0157",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0081",
+    "inicio": "2026-11-12T17:01:00",
+    "fin": "2026-11-12T18:35:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0082",
+    "inicio": "2026-11-12T18:40:00",
+    "fin": "2026-11-12T19:02:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0083",
+    "inicio": "2026-11-13T08:56:00",
+    "fin": "2026-11-13T10:31:00",
+    "expediente": "EXP-2026-0149",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0084",
+    "inicio": "2026-11-13T10:33:00",
+    "fin": "2026-11-13T12:03:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "reunión",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0085",
+    "inicio": "2026-11-13T12:11:00",
+    "fin": "2026-11-13T13:49:00",
+    "expediente": "EXP-2026-0171",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0086",
+    "inicio": "2026-11-13T13:54:00",
+    "fin": "2026-11-13T14:18:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0087",
+    "inicio": "2026-11-13T15:25:00",
+    "fin": "2026-11-13T16:37:00",
+    "expediente": "EXP-2026-0165",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0088",
+    "inicio": "2026-11-13T16:39:00",
+    "fin": "2026-11-13T17:05:00",
+    "expediente": "EXP-2026-0142",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0089",
+    "inicio": "2026-11-13T17:07:00",
+    "fin": "2026-11-13T17:30:00",
+    "expediente": "EXP-2026-0120",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0090",
+    "inicio": "2026-11-13T17:30:00",
+    "fin": "2026-11-13T17:50:00",
+    "expediente": "INT-GEST",
+    "actividad": "imputacion",
+    "sin_rastro": false
+  },
+  {
+    "id": "b0091",
+    "inicio": "2026-11-13T17:50:00",
+    "fin": "2026-11-13T18:50:00",
+    "expediente": "EXP-2026-0098",
+    "actividad": "trabajo",
+    "sin_rastro": false
+  }
+]

@@ -1,0 +1,864 @@
+{
+  "semilla_principal": {
+    "reglas": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 91.1,
+      "precision_minutos": 96.2,
+      "exactitud_global": 87.6,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 45,
+      "bloques_gold": 43,
+      "acierto_bloques": 86.7,
+      "acierto_top3": 91.1,
+      "bloques_a_revisar": 5,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 91.1,
+          "precision": 96.2
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 91.1,
+          "precision": 96.2
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 89.3,
+          "precision": 96.1
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 88.4,
+          "precision": 97.1
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 83.7,
+          "precision": 97.6
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 80.4,
+          "precision": 97.5
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 57.7,
+          "precision": 96.8
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 11.1,
+          "precision": 98.5
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "veces": 2
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0171",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0011",
+          "inicio": "2026-11-10T15:29",
+          "minutos": 74,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0171",
+          "confianza": 0.886,
+          "explicacion": [
+            "Interlocutor cfo@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (7 min)",
+            "Interlocutor legal@ghatlantico.example, contacto de Grupo Hotelero Atlántico S.A. (6 min)",
+            "mlopez@vento.example está asignado al expediente (20 min)",
+            "13 de 67 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0006",
+          "inicio": "2026-11-09T18:48",
+          "minutos": 22,
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "confianza": 0.425,
+          "explicacion": [
+            "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (22 min)",
+            "22 de 22 min con señales directas de este expediente",
+            "Duda con EXP-2026-0157 (50% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0032",
+          "inicio": "2026-11-12T16:25",
+          "minutos": 13,
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "confianza": 0.5,
+          "explicacion": [
+            "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
+            "13 de 13 min con señales directas de este expediente",
+            "Duda con EXP-2026-0157 (50% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0015",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 5,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.885,
+          "explicacion": [
+            "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (3 min)",
+            "Palabras clave: «AEAT», «requerimiento» (3 min)",
+            "3 de 5 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0029",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.745,
+          "explicacion": [
+            "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+            "3 de 5 min con señales directas de este expediente",
+            "Duda con EXP-2026-0133 (41% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0043",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.903,
+          "explicacion": [
+            "Contiene la referencia 2026-0157 (3 min)",
+            "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (3 min)",
+            "3 de 4 min con señales directas de este expediente"
+          ]
+        }
+      ],
+      "error_facturable_minutos": 0,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 89.1,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 96.0,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 97.0,
+          "eventos": 33
+        }
+      }
+    },
+    "semantico": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 90.3,
+      "precision_minutos": 87.3,
+      "exactitud_global": 78.8,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 45,
+      "bloques_gold": 43,
+      "acierto_bloques": 79.5,
+      "acierto_top3": 81.8,
+      "bloques_a_revisar": 5,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 90.3,
+          "precision": 87.3
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 90.3,
+          "precision": 87.3
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 90.3,
+          "precision": 87.3
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 90.3,
+          "precision": 87.3
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 85.2,
+          "precision": 92.4
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 71.6,
+          "precision": 95.3
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 41.8,
+          "precision": 100.0
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 0.0,
+          "precision": 0.0
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "veces": 2
+        },
+        {
+          "real": "EXP-2026-0171",
+          "propuesto": "INT-GEST",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0149",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0171",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0002",
+          "inicio": "2026-11-09T10:18",
+          "minutos": 75,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.54,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.35) (75 min)",
+            "75 de 75 min con señales directas de este expediente",
+            "Duda con EXP-2026-0142 (45% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0004",
+          "inicio": "2026-11-09T11:50",
+          "minutos": 43,
+          "real": "EXP-2026-0171",
+          "propuesto": "INT-GEST",
+          "confianza": 0.582,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.23) (30 min)",
+            "30 de 39 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0018",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 34,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.793,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.39) (3 min)",
+            "3 de 33 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0031",
+          "inicio": "2026-11-12T13:35",
+          "minutos": 26,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.681,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.24) (13 min)",
+            "13 de 26 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0036",
+          "inicio": "2026-11-12T18:40",
+          "minutos": 22,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.63,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.24) (20 min)",
+            "20 de 22 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0011",
+          "inicio": "2026-11-10T09:57",
+          "minutos": 20,
+          "real": "EXP-2026-0171",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.635,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.51) (1 min)",
+            "1 de 20 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0007",
+          "inicio": "2026-11-09T17:58",
+          "minutos": 7,
+          "real": "EXP-2026-0149",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.66,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.21) (7 min)",
+            "7 de 7 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0032",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.538,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.35) (3 min)",
+            "3 de 5 min con señales directas de este expediente",
+            "Duda con EXP-2026-0133 (44% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0043",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.533,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.25) (3 min)",
+            "3 de 4 min con señales directas de este expediente"
+          ]
+        }
+      ],
+      "error_facturable_minutos": 39,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 84.8,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 86.1,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 90.9,
+          "eventos": 33
+        }
+      }
+    },
+    "hibrido": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 91.2,
+      "precision_minutos": 94.5,
+      "exactitud_global": 86.2,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 47,
+      "bloques_gold": 43,
+      "acierto_bloques": 85.1,
+      "acierto_top3": 89.4,
+      "bloques_a_revisar": 4,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 91.2,
+          "precision": 94.5
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 91.2,
+          "precision": 94.5
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 91.2,
+          "precision": 94.5
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 89.1,
+          "precision": 94.7
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 88.0,
+          "precision": 95.3
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 83.5,
+          "precision": 99.3
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 64.2,
+          "precision": 99.4
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 14.0,
+          "precision": 98.5
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "veces": 2
+        },
+        {
+          "real": "EXP-2026-0149",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0002",
+          "inicio": "2026-11-09T10:18",
+          "minutos": 75,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.678,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.35) (75 min)",
+            "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (75 min)",
+            "Menciona a «Conservas Rías Altas S.L.» (cliente con varios expedientes) (75 min)",
+            "75 de 75 min con señales directas de este expediente",
+            "Duda con EXP-2026-0142 (49% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0030",
+          "inicio": "2026-11-12T13:48",
+          "minutos": 13,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.681,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.24) (13 min)",
+            "13 de 13 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0034",
+          "inicio": "2026-11-12T16:25",
+          "minutos": 13,
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "confianza": 0.5,
+          "explicacion": [
+            "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
+            "13 de 13 min con señales directas de este expediente",
+            "Duda con EXP-2026-0157 (50% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0006",
+          "inicio": "2026-11-09T17:58",
+          "minutos": 7,
+          "real": "EXP-2026-0149",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.418,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.21) (7 min)",
+            "7 de 7 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0016",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 5,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.904,
+          "explicacion": [
+            "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.39) (3 min)",
+            "Palabras clave: «AEAT», «requerimiento» (3 min)",
+            "3 de 5 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0031",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.773,
+          "explicacion": [
+            "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.35) (3 min)",
+            "3 de 5 min con señales directas de este expediente",
+            "Duda con EXP-2026-0133 (41% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0045",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.869,
+          "explicacion": [
+            "Contiene la referencia 2026-0157 (3 min)",
+            "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.25) (3 min)",
+            "3 de 4 min con señales directas de este expediente"
+          ]
+        }
+      ],
+      "error_facturable_minutos": 0,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 91.3,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 96.0,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 93.9,
+          "eventos": 33
+        }
+      }
+    },
+    "hibrido+historial": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 91.2,
+      "precision_minutos": 98.2,
+      "exactitud_global": 89.6,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 45,
+      "bloques_gold": 43,
+      "acierto_bloques": 88.9,
+      "acierto_top3": 91.1,
+      "bloques_a_revisar": 1,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 91.2,
+          "precision": 98.2
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 91.2,
+          "precision": 98.2
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 91.2,
+          "precision": 98.2
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 90.7,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 90.7,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 86.9,
+          "precision": 99.3
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 62.5,
+          "precision": 99.4
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 19.8,
+          "precision": 99.0
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0028",
+          "inicio": "2026-11-12T13:48",
+          "minutos": 13,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.425,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.23) (13 min)",
+            "13 de 13 min con señales directas de este expediente",
+            "Duda con EXP-2026-0098 (49% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0032",
+          "inicio": "2026-11-12T16:25",
+          "minutos": 13,
+          "real": "EXP-2026-0157",
+          "propuesto": "EXP-2026-0142",
+          "confianza": 0.652,
+          "explicacion": [
+            "Interlocutor jfernandez@riasaltas.example, contacto de Conservas Rías Altas S.L. (comparte cliente con 1 expediente/s más) (13 min)",
+            "Historial: jfernandez@riasaltas.example aparece en 7 de 11 actividades validadas de este expediente (13 min)",
+            "Texto similar a la ficha del expediente (similitud 0.13) (13 min)",
+            "13 de 13 min con señales directas de este expediente",
+            "Duda con EXP-2026-0157 (45% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0014",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 5,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.911,
+          "explicacion": [
+            "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.46) (3 min)",
+            "Historial: finanzas@orzantech.example aparece en 3 de 4 actividades validadas de este expediente (3 min)",
+            "3 de 5 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0029",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.738,
+          "explicacion": [
+            "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+            "Historial: gerencia@textilmarinan.example aparece en 5 de 7 actividades validadas de este expediente (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.24) (3 min)",
+            "3 de 5 min con señales directas de este expediente",
+            "Duda con EXP-2026-0133 (35% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0043",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.878,
+          "explicacion": [
+            "Contiene la referencia 2026-0157 (3 min)",
+            "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (3 min)",
+            "Historial: compras@riasaltas.example aparece en 4 de 5 actividades validadas de este expediente (3 min)",
+            "3 de 4 min con señales directas de este expediente"
+          ]
+        }
+      ],
+      "error_facturable_minutos": 0,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 93.5,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 96.0,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 97.0,
+          "eventos": 33
+        }
+      }
+    }
+  },
+  "robustez": {
+    "reglas": {
+      "cobertura": {
+        "media": 90.4,
+        "desv": 4.4
+      },
+      "precision_minutos": {
+        "media": 96.1,
+        "desv": 1.7
+      },
+      "exactitud_global": {
+        "media": 86.8,
+        "desv": 3.8
+      },
+      "acierto_bloques": {
+        "media": 87.0,
+        "desv": 4.1
+      },
+      "acierto_top3": {
+        "media": 89.6,
+        "desv": 4.8
+      }
+    },
+    "semantico": {
+      "cobertura": {
+        "media": 86.9,
+        "desv": 2.4
+      },
+      "precision_minutos": {
+        "media": 85.7,
+        "desv": 2.5
+      },
+      "exactitud_global": {
+        "media": 74.4,
+        "desv": 2.9
+      },
+      "acierto_bloques": {
+        "media": 78.8,
+        "desv": 4.6
+      },
+      "acierto_top3": {
+        "media": 83.9,
+        "desv": 3.9
+      }
+    },
+    "hibrido": {
+      "cobertura": {
+        "media": 90.4,
+        "desv": 4.4
+      },
+      "precision_minutos": {
+        "media": 96.5,
+        "desv": 1.6
+      },
+      "exactitud_global": {
+        "media": 87.2,
+        "desv": 4.6
+      },
+      "acierto_bloques": {
+        "media": 85.6,
+        "desv": 4.4
+      },
+      "acierto_top3": {
+        "media": 88.9,
+        "desv": 5.3
+      }
+    },
+    "hibrido+historial": {
+      "cobertura": {
+        "media": 92.3,
+        "desv": 5.4
+      },
+      "precision_minutos": {
+        "media": 95.1,
+        "desv": 3.2
+      },
+      "exactitud_global": {
+        "media": 87.7,
+        "desv": 4.4
+      },
+      "acierto_bloques": {
+        "media": 84.8,
+        "desv": 5.7
+      },
+      "acierto_top3": {
+        "media": 89.5,
+        "desv": 5.7
+      }
+    }
+  }
+}
