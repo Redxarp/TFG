@@ -132,10 +132,10 @@ def informe(principal: dict, robustez: dict, n_semillas: int, llm: dict | None =
                  f"{r['acierto_bloques']}% | {r['acierto_top3']}% | {r['bloques_a_revisar']} |")
     ref = principal.get("hibrido+historial") or next(iter(principal.values()))
     if llm:
+        tiempos = (f"{llm['segundos_media']} s de media por bloque · {llm['segundos_total']} s en total."
+                   if llm["segundos_media"] else "todas las respuestas salieron de la caché (sin tiempos).")
         L += ["", f"**LLM:** {llm['proveedor']} · `{llm['modelo']}` · {llm['llamadas']} llamadas nuevas "
-              f"({llm['desde_cache']} desde caché, {llm['errores']} errores) · "
-              (f"{llm['segundos_media']} s de media por bloque · {llm['segundos_total']} s en total."
-               if llm['segundos_media'] else "todas las respuestas salieron de la caché (sin tiempos)."),
+              f"({llm['desde_cache']} desde caché, {llm['errores']} errores) · " + tiempos,
               "Los modos con LLM solo se evalúan en la semilla principal (no en la tabla de robustez)."]
         for nombre in ("hibrido+llm", "solo-llm"):
             a = principal.get(nombre, {}).get("analisis_llm")

@@ -99,3 +99,30 @@ def test_ollama_apagado_no_rompe_el_flujo(tmp_path):
     salida = refinar(bloques, eventos, EXPS, ClienteMedido(cliente))
     assert salida[0].expediente == bloques[0].expediente
     assert any("LLM no disponible" in linea for linea in salida[0].explicacion)
+
+
+class LLMDeReferencia:
+    """Responde siempre con la referencia que encuentre en el bloque (sin red)."""
+
+    modelo = "referencia"
+
+    def completar(self, sistema, mensaje):
+        m = re.search(r"(20\d\d)[-/ ](\d{4})", mensaje.split("BLOQUE", 1)[-1])
+        exp = f"{m.group(1)}-{m.group(2)}" if m else None  # sin prefijo EXP-: se normaliza
+        return json.dumps({"expediente": exp, "confianza": 0.9, "explicacion": "ref", "descripcion": "x"})
+
+
+def test_experimento_con_llm_genera_informe_completo(tmp_path):
+    from datetime import date
+
+    from imputacion.cli import ejecutar_modos, informe
+    from imputacion.motor.llm import ClienteMedido
+    from imputacion.sintetico.generador import Generador
+
+    Generador(semilla=5).guardar(tmp_path)
+    llm = ClienteMedido(LLMDeReferencia())
+    res, props = ejecutar_modos(tmp_path, date(2026, 11, 9), llm)
+    assert {"hibrido+llm", "solo-llm"} <= set(res)
+    assert "analisis_llm" in res["solo-llm"]
+    texto = informe(res, {}, 0, llm.resumen() | {"proveedor": "falso"})
+    assert "### solo-llm: ¿sirve la confianza" in texto and "**LLM:**" in texto

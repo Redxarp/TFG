@@ -13,7 +13,7 @@ Historial = semana 1 (validada por la abogada). Evaluación = semana 2.
 | hibrido+llm | 91.2% | 98.8% | 90.1% | 90.7% | 90.7% | 1 |
 | solo-llm | 89.4% | 98.8% | 88.3% | 90.5% | 90.5% | 1 |
 
-**LLM:** ollama · `qwen2.5:7b` · 0 llamadas nuevas (48 desde caché, 0 errores) · None s de media por bloque · 0 s en total.
+**LLM:** ollama · `qwen2.5:7b` · 0 llamadas nuevas (48 desde caché, 0 errores) · todas las respuestas salieron de la caché (sin tiempos).
 Los modos con LLM solo se evalúan en la semilla principal (no en la tabla de robustez).
 
 ### hibrido+llm: cambios respecto al motor híbrido
