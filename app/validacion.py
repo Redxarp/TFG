@@ -69,7 +69,9 @@ with st.sidebar:
     modo = st.selectbox("Modo del motor", modos, index=modos.index("hibrido+historial") if "hibrido+historial" in modos else 0)
     bloques = propuestas[modo]
     dias = sorted({b["inicio"][:10] for b in bloques})
-    dia = st.selectbox("Día", dias, format_func=lambda d: datetime.fromisoformat(d).strftime("%A %d/%m/%Y"))
+    semana = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
+    dia = st.selectbox("Día", dias, format_func=lambda d: f"{semana[datetime.fromisoformat(d).weekday()]} "
+                                                          f"{datetime.fromisoformat(d):%d/%m/%Y}")
     ver_gold = st.toggle("Modo evaluación (mostrar la verdad)", value=False,
                          help="Solo existe en el dataset sintético. Muestra si cada propuesta era correcta.")
     st.caption("Usuaria simulada: Ana Souto, asociada senior. Datos 100 % sintéticos.")
@@ -145,7 +147,10 @@ with tab_metricas:
                                                "acierto_top3", "bloques_a_revisar"]}} for m, r in principal.items()]
     st.subheader("Comparativa de modos (semana 2)")
     st.dataframe(pd.DataFrame(filas), hide_index=True, width="stretch")
-    r = principal[modo]
+    r = principal.get(modo)
+    if r is None:
+        st.info("Este modo no está en el último experimento. Vuelve a ejecutar `imputacion experimento`.")
+        st.stop()
     st.subheader(f"Curva confianza → precisión · {modo}")
     curva = pd.DataFrame(r["curva_confianza"]).set_index("umbral")
     st.line_chart(curva[["cobertura", "precision"]])

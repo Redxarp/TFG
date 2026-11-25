@@ -21,16 +21,32 @@ streamlit run app/validacion.py   # interfaz de validación
 pytest                      # tests
 ```
 
-Para probar la capa LLM con los bloques dudosos:
+### Probar el LLM en local con Ollama (Windows)
 
-```bash
-pip install -e ".[llm]"
-export ANTHROPIC_API_KEY=...                  # Claude
-imputacion experimento --llm anthropic
-# o un modelo local con Ollama (lo más adecuado para datos confidenciales):
-export OPENAI_BASE_URL=http://localhost:11434/v1 IMPUTACION_LLM_MODELO=llama3.1:8b
-imputacion experimento --llm openai
-```
+1. Instala Ollama: `winget install Ollama.Ollama` (o el instalador de ollama.com). Queda en segundo plano.
+2. Descarga un modelo según tu RAM:
+
+   | RAM del PC | Modelo | Tamaño |
+   |---|---|---|
+   | 8 GB | `qwen2.5:3b` | ~2 GB |
+   | 16 GB (recomendado) | `qwen2.5:7b` | ~5 GB |
+   | 32 GB o GPU con 12 GB+ | `qwen2.5:14b` | ~9 GB |
+
+   ```powershell
+   ollama pull qwen2.5:7b
+   ```
+3. En el entorno del proyecto:
+   ```powershell
+   python -m pip install -e ".[llm]"
+   python -m imputacion.cli llm-prueba --llm ollama --llm-modelo qwen2.5:7b    # 1 bloque, para comprobar
+   python -m imputacion.cli experimento --llm ollama --llm-modelo qwen2.5:7b   # ~50 llamadas
+   ```
+   Se añaden los modos **hibrido+llm** (el LLM solo revisa los bloques dudosos) y **solo-llm**
+   (el LLM decide todos los bloques sin ver al motor). Las respuestas se guardan en caché
+   (`results/cache_llm_*.jsonl`): si interrumpes el experimento, al relanzarlo continúa por donde iba.
+
+Con la API de Claude: `$env:ANTHROPIC_API_KEY="..."` y `--llm anthropic`. Con cualquier API compatible
+con OpenAI: `--llm openai --llm-url <url> --llm-modelo <modelo>`.
 
 ## Cómo funciona
 

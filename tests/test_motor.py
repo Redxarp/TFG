@@ -126,6 +126,13 @@ def test_seudonimiza_correos_conservando_dominio():
     assert "jf@" not in s and "@riasaltas.example" in s
 
 
+def test_seudonimiza_nombre_suelto_en_titulos():
+    s = seudonimizar("Llamada de Teams con jfernandez con jfernandez@riasaltas.example")
+    assert "jfernandez" not in s
+    alias = s.split("con ")[1].strip()
+    assert s.count(alias) == 2  # mismo alias en el título y en el correo
+
+
 def test_interpretar_descarta_expedientes_inventados():
     ids = {e.id for e in EXPS}
     assert interpretar('{"expediente": "EXP-9999", "confianza": 0.9}', ids) is None
