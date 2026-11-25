@@ -46,7 +46,12 @@ Los expedientes INT-* son tiempo interno no facturable.
 Responde SOLO con un objeto JSON, sin texto adicional:
 {"expediente": "<id exacto de la lista o null>", "confianza": <número entre 0 y 1>,
  "explicacion": "<una frase>", "descripcion": "<descripción facturable breve en español>"}
-Si no hay información suficiente, usa "expediente": null y confianza baja. No inventes."""
+Si no hay información suficiente, usa "expediente": null y confianza baja. No inventes.
+La confianza debe reflejar la evidencia real: si varios expedientes encajan igual de bien
+(por ejemplo, un cliente con dos expedientes y ninguna pista más), elige el más probable
+pero con confianza 0.5 o menor.
+Los identificadores persona_xxxxxx son personas anonimizadas: en la descripción facturable
+no los uses; habla de «el cliente», «la contraparte» o «el equipo»."""
 
 
 # ------------------------------------------------------------------ clientes
@@ -207,12 +212,24 @@ def interpretar(respuesta: str, ids_validos: set[str]) -> dict | None:
             "descripcion": str(datos.get("descripcion", ""))}
 
 
+def restaurar(texto: str, eventos: list[Evento]) -> str:
+    """Deshace la seudonimización en local (el LLM nunca ve los nombres reales)."""
+    for ev in eventos:
+        for p in ev.participantes:
+            usuario = p.split("@")[0]
+            texto = texto.replace(_alias_persona(usuario), usuario)
+    return texto
+
+
 def _preguntar(cliente, bloque, eventos, expedientes, incluir_propuesta) -> tuple[dict | None, str | None]:
     try:
         texto = cliente.completar(SISTEMA, construir_mensaje(bloque, eventos, expedientes, incluir_propuesta))
     except Exception as exc:  # red, cuota, modelo no descargado...: nunca romper el flujo
         return None, f"LLM no disponible: {type(exc).__name__}: {str(exc)[:120]}"
     r = interpretar(texto, {e.id for e in expedientes})
+    if r:
+        r["explicacion"] = restaurar(r["explicacion"], eventos)
+        r["descripcion"] = restaurar(r["descripcion"], eventos)
     return r, None if r else "Respuesta del LLM no válida (se descarta)"
 
 

@@ -185,3 +185,11 @@ def test_empate_no_sale_como_seguro():
     eventos = [ev(1, 0, 15, "Llamada de Teams con jf", tipo="llamada", participantes=["jf@riasaltas.example"])]
     b = MotorImputacion(EXPS, "reglas").proponer(eventos)[0]
     assert b.estado == "revisar" and b.confianza < 0.1
+
+
+def test_restaurar_deshace_la_seudonimizacion_en_local():
+    from imputacion.motor.llm import restaurar
+
+    e = ev(1, 0, 5, "Llamada", tipo="llamada", participantes=["jf@riasaltas.example"])
+    alias = seudonimizar("jf@riasaltas.example").split("@")[0]
+    assert restaurar(f"Llamada con {alias} sobre la demanda", [e]) == "Llamada con jf sobre la demanda"
