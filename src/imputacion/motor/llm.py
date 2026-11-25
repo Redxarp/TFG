@@ -188,6 +188,22 @@ def construir_mensaje(bloque: BloquePropuesto, eventos: list[Evento], expediente
     return seudonimizar("\n".join(lineas))
 
 
+def normalizar_id(exp: str, ids_validos: set[str]) -> str | None:
+    """Acepta variantes de formato de un id existente («2026-0133», «exp-2026-0133»),
+    pero nunca un expediente que no exista."""
+    if exp in ids_validos:
+        return exp
+    por_mayus = {i.upper(): i for i in ids_validos}
+    if exp.strip().upper() in por_mayus:
+        return por_mayus[exp.strip().upper()]
+    m = re.search(r"(20\d{2})[-/ ](\d{4})", exp)
+    if m:
+        candidato = f"EXP-{m.group(1)}-{m.group(2)}"
+        if candidato in ids_validos:
+            return candidato
+    return None
+
+
 def interpretar(respuesta: str, ids_validos: set[str]) -> dict | None:
     respuesta = RE_PENSAMIENTO.sub("", respuesta)
     m = re.search(r"\{.*\}", respuesta, flags=re.DOTALL)
@@ -202,8 +218,10 @@ def interpretar(respuesta: str, ids_validos: set[str]) -> dict | None:
     exp = datos.get("expediente")
     if exp in ("null", "", "None"):
         exp = None
-    if exp is not None and exp not in ids_validos:
-        return None  # el LLM ha inventado un expediente: se descarta
+    if exp is not None:
+        exp = normalizar_id(str(exp), ids_validos)
+        if exp is None:
+            return None  # el LLM ha inventado un expediente: se descarta
     try:
         conf = max(0.0, min(1.0, float(datos.get("confianza", 0))))
     except (TypeError, ValueError):
@@ -258,6 +276,11 @@ def refinar(bloques: list[BloquePropuesto], eventos: list[Evento], expedientes: 
         if r is None:
             salida.append(replace(b, explicacion=b.explicacion + [aviso]))
             continue
+        if r["expediente"] is None:
+            # El LLM puede cambiar una propuesta, pero no borrarla: si no lo ve claro,
+            # se mantiene la del motor y el bloque sigue pendiente de revisar.
+            salida.append(replace(b, explicacion=b.explicacion + [f"LLM: sin información suficiente ({r['explicacion']})"]))
+            continue
         salida.append(replace(
             b,
             expediente=r["expediente"],
@@ -266,7 +289,7 @@ def refinar(bloques: list[BloquePropuesto], eventos: list[Evento], expedientes: 
             [(r["expediente"], round(r["confianza"], 3))] + [a for a in b.alternativas if a[0] != r["expediente"]][:2],
             explicacion=[f"LLM: {r['explicacion']}"] + b.explicacion,
             descripcion=r["descripcion"] or b.descripcion,
-            estado="propuesto" if r["expediente"] and r["confianza"] >= umbral else ("revisar" if r["expediente"] else "sin_evidencia"),
+            estado="propuesto" if r["confianza"] >= umbral else "revisar",
             fuente="llm",
         ))
     return salida

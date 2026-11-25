@@ -728,6 +728,356 @@
           "eventos": 33
         }
       }
+    },
+    "hibrido+llm": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 91.2,
+      "precision_minutos": 98.8,
+      "exactitud_global": 90.1,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 43,
+      "bloques_gold": 43,
+      "acierto_bloques": 90.7,
+      "acierto_top3": 90.7,
+      "bloques_a_revisar": 1,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 91.2,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 84.1,
+          "precision": 99.6
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 83.1,
+          "precision": 99.6
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 57.7,
+          "precision": 99.4
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0028",
+          "inicio": "2026-11-12T13:48",
+          "minutos": 13,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.681,
+          "explicacion": [
+            "Texto similar a la ficha del expediente (similitud 0.24) (13 min)",
+            "13 de 13 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0014",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 5,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.904,
+          "explicacion": [
+            "Interlocutor finanzas@orzantech.example, contacto de Tecnologías Orzán S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.39) (3 min)",
+            "Palabras clave: «AEAT», «requerimiento» (3 min)",
+            "3 de 5 min con señales directas de este expediente"
+          ]
+        },
+        {
+          "bloque": "p0029",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.6,
+          "explicacion": [
+            "LLM: El bloque menciona correo sobre acreedores, lo que se relaciona directamente con el expediente de concurso de acreedores.",
+            "Interlocutor gerencia@textilmarinan.example, contacto de Textil Mariñán S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.35) (3 min)",
+            "3 de 5 min con señales directas de este expediente",
+            "Duda con EXP-2026-0133 (41% del peso)"
+          ]
+        },
+        {
+          "bloque": "p0041",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.923,
+          "explicacion": [
+            "Contiene la referencia 2026-0157 (3 min)",
+            "Interlocutor compras@riasaltas.example, contacto de Conservas Rías Altas S.L. (3 min)",
+            "Texto similar a la ficha del expediente (similitud 0.25) (3 min)",
+            "3 de 4 min con señales directas de este expediente"
+          ]
+        }
+      ],
+      "error_facturable_minutos": 0,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 93.5,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 96.0,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 100.0,
+          "eventos": 33
+        }
+      },
+      "analisis_llm": {
+        "cambios": [
+          {
+            "bloque": "p0002",
+            "inicio": "2026-11-09T10:18",
+            "minutos": 75,
+            "real": "EXP-2026-0142",
+            "motor": "EXP-2026-0157",
+            "llm": "EXP-2026-0142",
+            "efecto": "arregla"
+          }
+        ],
+        "calibracion": {
+          "0.60": {
+            "aciertos": 3,
+            "bloques": 4
+          }
+        }
+      }
+    },
+    "solo-llm": {
+      "minutos_trabajados": 2444,
+      "minutos_con_rastro_digital": 2234,
+      "cobertura": 89.4,
+      "precision_minutos": 98.8,
+      "exactitud_global": 88.3,
+      "techo_por_falta_de_rastro": 91.4,
+      "bloques_propuestos": 43,
+      "bloques_gold": 43,
+      "acierto_bloques": 90.5,
+      "acierto_top3": 90.5,
+      "bloques_a_revisar": 1,
+      "curva_confianza": [
+        {
+          "umbral": 0.0,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.3,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.4,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.5,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.6,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.7,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.8,
+          "cobertura": 89.4,
+          "precision": 98.8
+        },
+        {
+          "umbral": 0.9,
+          "cobertura": 59.6,
+          "precision": 100.0
+        }
+      ],
+      "confusiones": [
+        {
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "veces": 1
+        },
+        {
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "veces": 1
+        }
+      ],
+      "errores": [
+        {
+          "bloque": "p0028",
+          "inicio": "2026-11-12T13:48",
+          "minutos": 13,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.8,
+          "explicacion": [
+            "LLM: El bloque de actividad se relaciona con un contrato de distribución, lo cual coincide con el tema de revisión y renegociación de contratos de suministro en el expediente EXP-2026-0157."
+          ]
+        },
+        {
+          "bloque": "p0014",
+          "inicio": "2026-11-11T08:58",
+          "minutos": 5,
+          "real": "EXP-2026-0133",
+          "propuesto": "EXP-2026-0165",
+          "confianza": 0.8,
+          "explicacion": [
+            "LLM: El correo es con la AEAT, que es una de las contrapartes en este expediente."
+          ]
+        },
+        {
+          "bloque": "p0029",
+          "inicio": "2026-11-12T14:01",
+          "minutos": 5,
+          "real": "EXP-2026-0142",
+          "propuesto": "EXP-2026-0120",
+          "confianza": 0.8,
+          "explicacion": [
+            "LLM: El bloque de actividad se refiere a un correo sobre herencia, lo cual se asocia con el expediente de concurso de acreedores y plan de reestructuración de Textil Mariñán S.L."
+          ]
+        },
+        {
+          "bloque": "p0041",
+          "inicio": "2026-11-13T17:25",
+          "minutos": 4,
+          "real": "EXP-2026-0120",
+          "propuesto": "EXP-2026-0157",
+          "confianza": 0.8,
+          "explicacion": [
+            "LLM: El correo recibido se refiere a penalizaciones relacionadas con el expediente de revisión y renegociación de contratos de suministro."
+          ]
+        }
+      ],
+      "error_facturable_minutos": 0,
+      "por_dificultad": {
+        "dificil": {
+          "acierto": 93.5,
+          "eventos": 46
+        },
+        "facil": {
+          "acierto": 96.0,
+          "eventos": 101
+        },
+        "media": {
+          "acierto": 97.0,
+          "eventos": 33
+        }
+      },
+      "analisis_llm": {
+        "cambios": [
+          {
+            "bloque": "p0001",
+            "inicio": "2026-11-09T09:31",
+            "minutos": 45,
+            "real": "INT-GEST",
+            "motor": "INT-GEST",
+            "llm": null,
+            "efecto": "estropea"
+          },
+          {
+            "bloque": "p0002",
+            "inicio": "2026-11-09T10:18",
+            "minutos": 75,
+            "real": "EXP-2026-0142",
+            "motor": "EXP-2026-0157",
+            "llm": "EXP-2026-0142",
+            "efecto": "arregla"
+          }
+        ],
+        "calibracion": {
+          "0.80": {
+            "aciertos": 12,
+            "bloques": 16
+          },
+          "0.90": {
+            "aciertos": 8,
+            "bloques": 8
+          },
+          "0.95": {
+            "aciertos": 2,
+            "bloques": 2
+          },
+          "1.00": {
+            "aciertos": 16,
+            "bloques": 16
+          },
+          "sin respuesta válida": {
+            "aciertos": 0,
+            "bloques": 1
+          }
+        }
+      }
     }
   },
   "robustez": {
@@ -820,5 +1170,13 @@
       }
     }
   },
-  "llm": null
+  "llm": {
+    "modelo": "qwen2.5:7b",
+    "llamadas": 0,
+    "desde_cache": 48,
+    "errores": 0,
+    "segundos_media": null,
+    "segundos_total": 0,
+    "proveedor": "ollama"
+  }
 }

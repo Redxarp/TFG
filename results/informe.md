@@ -10,6 +10,36 @@ Historial = semana 1 (validada por la abogada). Evaluación = semana 2.
 | semantico | 90.2% | 86.0% | 77.6% | 77.3% | 84.1% | 9 |
 | hibrido | 91.2% | 95.4% | 87.0% | 88.4% | 90.7% | 5 |
 | hibrido+historial | 91.2% | 97.5% | 88.9% | 88.9% | 88.9% | 8 |
+| hibrido+llm | 91.2% | 98.8% | 90.1% | 90.7% | 90.7% | 1 |
+| solo-llm | 89.4% | 98.8% | 88.3% | 90.5% | 90.5% | 1 |
+
+**LLM:** ollama · `qwen2.5:7b` · 0 llamadas nuevas (48 desde caché, 0 errores) · None s de media por bloque · 0 s en total.
+Los modos con LLM solo se evalúan en la semilla principal (no en la tabla de robustez).
+
+### hibrido+llm: cambios respecto al motor híbrido
+
+- 2026-11-09T10:18 (75 min): motor EXP-2026-0157 → LLM EXP-2026-0142 · real EXP-2026-0142 · **arregla**
+
+### hibrido+llm: ¿sirve la confianza que declara el LLM?
+
+| Confianza declarada | Aciertos | Bloques |
+|---|---|---|
+| 0.60 | 3 | 4 |
+
+### solo-llm: cambios respecto al motor híbrido
+
+- 2026-11-09T09:31 (45 min): motor INT-GEST → LLM None · real INT-GEST · **estropea**
+- 2026-11-09T10:18 (75 min): motor EXP-2026-0157 → LLM EXP-2026-0142 · real EXP-2026-0142 · **arregla**
+
+### solo-llm: ¿sirve la confianza que declara el LLM?
+
+| Confianza declarada | Aciertos | Bloques |
+|---|---|---|
+| 0.80 | 12 | 16 |
+| 0.90 | 8 | 8 |
+| 0.95 | 2 | 2 |
+| 1.00 | 16 | 16 |
+| sin respuesta válida | 0 | 1 |
 
 Techo teórico de cobertura (minutos con rastro digital): **91.4%**. El resto es trabajo sin huella (llamadas al móvil, reuniones presenciales) que el sistema no puede ver.
 

@@ -51,6 +51,75 @@ nuevo es débil, el contexto le arrastra al anterior (bloque del 10/11 a las 16:
 calibración ese bloque sale 🟠 con confianza 0,16 y el abogado lo ve. Tras la iteración, **los únicos
 errores que quedan en 🟢 en la semilla principal son del tipo «¿error de la verdad?»**.
 
+
+### Evaluación del LLM (25/11/2026)
+
+**Montaje.** `qwen2.5:7b` en local con Ollama, en el portátil del alumno, sin GPU. Media de 16 s por
+bloque; la primera llamada tarda 77 s porque incluye cargar el modelo. Se usa la semana 2 de la semilla
+principal: 43 bloques. Hay dos formas de usar el LLM:
+
+- **híbrido + LLM**: el LLM solo ve los bloques dudosos (5).
+- **solo LLM**: el LLM decide los 43 bloques sin ver al motor. Usa los mismos límites de bloque que el
+  motor, lo que le da ventaja.
+
+| Modo | Llamadas | Cobertura | Exactitud global | Acierto bloques |
+|---|---|---|---|---|
+| Híbrido | 0 | 91,2 % | 87,0 % | 88,4 % |
+| Híbrido + historial | 0 | 91,2 % | 88,9 % | 88,9 % |
+| **Híbrido + LLM** | **5** | **91,2 %** | **90,1 %** | **90,7 %** |
+| Solo LLM | 43 | 89,4 % | 88,3 % | 90,5 % |
+
+*(Cifras tras los dos ajustes de interpretación descritos abajo. Antes de ellos: híbrido + LLM 88,3 %
+y solo LLM 85,4 % de exactitud global.)*
+
+**Qué aporta.** Entiende el tema. La reunión «Preparación audiencia previa Rías Altas» (75 min) es
+procesal, así que va a la reclamación (0142). TF-IDF la mandaba a contratos (0157) y el LLM la
+corrige. Es el único cambio del modo híbrido + LLM, y basta para ganar 3 puntos.
+
+**Qué no aporta.** No hace magia: `Contrato_distribucion_2023.pdf` lo envía a contratos de suministro
+(0157), igual que el motor, aunque el asunto es una reclamación *contra un distribuidor* (0142). En una
+llamada con el contacto compartido de Rías Altas, donde no hay forma de saberlo, elige uno con 0,8 de
+confianza: acierta por azar.
+
+**Confianza declarada.** Solo usa los valores 0,8, 0,9, 0,95 y 1. Los bloques con ≥ 0,9 aciertan
+26 de 26; los de 0,8, 12 de 16 (75 %). Tiene algo de señal, pero es demasiado gruesa: no distingue
+un empate real de un caso claro e ignora la instrucción de bajar la confianza en los empates. **No
+sirve para auto-aceptar**: la confianza debe salir de las evidencias del motor.
+
+**Formato.** En 2 de 43 respuestas devolvió `"2026-0133"` sin el prefijo `EXP-`, así que se
+descartaban, aunque eran correctas. En otra devolvió `null` para el comité semanal (INT-GEST), a pesar
+de la palabra clave «comité».
+
+**Descripciones facturables.** Son más naturales que las plantillas, pero contienen **datos falsos**:
+- Confunde papeles: «conciliación SMAC *con Marcos Pereiro*», cuando la reunión era con RR. HH. del
+  cliente y Pereiro es la contraparte; «correos con la contraparte», cuando eran con el cliente;
+  «conversación con el equipo», cuando era una llamada con la clienta.
+- Mezcla asuntos: «correspondencia sobre herencia y su impacto en el concurso de acreedores».
+- Inventa contenido que no consta: «avances», «facturas impagadas».
+
+En una factura esto es un riesgo serio, mayor que equivocarse de expediente. Algunas explicaciones
+también son incoherentes («un correo sobre herencia se asocia con el concurso»).
+
+**Ajustes aplicados** (medidos sobre las mismas respuestas guardadas en caché):
+1. Se aceptan variantes de formato de un id existente (`2026-0133` → `EXP-2026-0133`), pero nunca un
+   expediente que no exista.
+2. **El LLM puede cambiar una propuesta, pero no borrarla.** Si responde `null`, se mantiene la del motor
+   y el bloque sigue pendiente de revisar.
+
+**Conclusión para la arquitectura.** El mejor resultado es híbrido + LLM: un LLM local pequeño,
+usado solo en los bloques dudosos, mejora 3 puntos con 5 llamadas por semana (~80 s de CPU). Darle
+todo al LLM es 9 veces más caro (~11 min por abogado y semana en CPU), expone toda la actividad y no
+acierta más. Además, **ni la confianza ni la descripción del LLM pueden usarse sin control.**
+
+**Limitaciones.** Un solo dataset y 43 bloques: cada bloque son 2–3 puntos. Los modos con LLM no están
+en la tabla de robustez. Los datos sintéticos favorecen a las reglas.
+
+**Siguientes pasos.**
+- Pasar al LLM el papel de cada interlocutor (cliente / contraparte / equipo) y comprobar que la
+  descripción solo menciona hechos presentes en los eventos.
+- Comparar con un modelo mayor (`qwen2.5:14b` o la API de Claude).
+- Repetir con los 5 datasets.
+
 ## 2. Dónde falla el prototipo
 
 1. **Clientes con varios expedientes.** Es la confusión más frecuente: Conservas Rías Altas tiene un
@@ -70,8 +139,8 @@ errores que quedan en 🟢 en la semilla principal son del tipo «¿error de la 
    que las evidencias no son independientes.
 6. **Descripciones pobres.** Las descripciones facturables salen de plantillas. Son correctas pero
    genéricas, y aquí es donde más puede aportar un LLM.
-7. **Capa LLM sin evaluar.** Está implementada (Claude, OpenAI/Azure u Ollama local) y probada con un
-   LLM simulado, pero aún no se ha medido con un modelo real.
+7. **El LLM se equivoca con seguridad y describe mal.** Ver la sección «Evaluación del LLM»: confianza
+   gruesa que no detecta empates y descripciones facturables con datos incorrectos.
 8. **Cambios de asunto con señal débil.** El contexto puede arrastrar el primer tramo de un asunto nuevo
    al anterior. Se detecta por la confianza baja, pero no se corrige.
 

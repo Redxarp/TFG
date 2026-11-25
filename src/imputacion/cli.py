@@ -63,8 +63,11 @@ def ejecutar_modos(carpeta: Path, corte: date, llm=None) -> tuple[dict, dict]:
         propuestas["hibrido+llm"] = refinar(propuestas["hibrido"], prueba, exps, llm)
         print("Modo solo-llm (todos los bloques):", file=sys.stderr)
         propuestas["solo-llm"] = solo_llm(propuestas["hibrido"], prueba, exps, llm)
+        from imputacion.evaluacion import analisis_llm
+
         for nombre in ("hibrido+llm", "solo-llm"):
             resultados[nombre] = evaluar(propuestas[nombre], gold_prueba, prueba, facturables)
+            resultados[nombre]["analisis_llm"] = analisis_llm(propuestas["hibrido"], propuestas[nombre], gold_prueba)
     return resultados, propuestas
 
 
@@ -131,8 +134,18 @@ def informe(principal: dict, robustez: dict, n_semillas: int, llm: dict | None =
     if llm:
         L += ["", f"**LLM:** {llm['proveedor']} · `{llm['modelo']}` · {llm['llamadas']} llamadas nuevas "
               f"({llm['desde_cache']} desde caché, {llm['errores']} errores) · "
-              f"{llm['segundos_media']} s de media por bloque · {llm['segundos_total']} s en total.",
+              (f"{llm['segundos_media']} s de media por bloque · {llm['segundos_total']} s en total."
+               if llm['segundos_media'] else "todas las respuestas salieron de la caché (sin tiempos)."),
               "Los modos con LLM solo se evalúan en la semilla principal (no en la tabla de robustez)."]
+        for nombre in ("hibrido+llm", "solo-llm"):
+            a = principal.get(nombre, {}).get("analisis_llm")
+            if not a:
+                continue
+            L += ["", f"### {nombre}: cambios respecto al motor híbrido", ""]
+            L += [f"- {c['inicio']} ({c['minutos']} min): motor {c['motor']} → LLM {c['llm']} · real {c['real']} · **{c['efecto']}**"
+                  for c in a["cambios"]] or ["- Ningún cambio"]
+            L += ["", f"### {nombre}: ¿sirve la confianza que declara el LLM?", "", "| Confianza declarada | Aciertos | Bloques |", "|---|---|---|"]
+            L += [f"| {k} | {v['aciertos']} | {v['bloques']} |" for k, v in a["calibracion"].items()]
     L += ["", f"Techo teórico de cobertura (minutos con rastro digital): **{ref['techo_por_falta_de_rastro']}%**. "
           "El resto es trabajo sin huella (llamadas al móvil, reuniones presenciales) que el sistema no puede ver.", "",
           f"## Robustez ({n_semillas} datasets con semillas distintas, media ± desviación)", "",

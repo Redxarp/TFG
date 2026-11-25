@@ -123,3 +123,28 @@ def evaluar(propuestas: list[BloquePropuesto], gold: list[BloqueGold], eventos: 
 
 def _pct(a: float, b: float) -> float:
     return round(100 * a / b, 1) if b else 0.0
+
+
+def analisis_llm(base: list[BloquePropuesto], con_llm: list[BloquePropuesto], gold: list[BloqueGold]) -> dict:
+    """Qué cambió el LLM respecto al motor y si su confianza declarada sirve de algo."""
+    mg = mapa_gold(gold)
+
+    def real(b):
+        c = Counter(mg[t][0] for t in _minutos(b.inicio, b.fin) if t in mg)
+        return c.most_common(1)[0][0] if c else None
+
+    por_id = {b.id: b for b in base}
+    cambios, calibracion = [], defaultdict(lambda: [0, 0])
+    for b in con_llm:
+        if b.fuente != "llm":
+            continue
+        r, m = real(b), por_id.get(b.id)
+        if m is not None and m.expediente != b.expediente:
+            cambios.append({"bloque": b.id, "inicio": b.inicio.isoformat(timespec="minutes"), "minutos": round(b.minutos),
+                            "real": r, "motor": m.expediente, "llm": b.expediente,
+                            "efecto": "arregla" if b.expediente == r else ("estropea" if m.expediente == r else "sigue mal")})
+        clave = "sin respuesta válida" if b.expediente is None else f"{b.confianza:.2f}"
+        calibracion[clave][1] += 1
+        calibracion[clave][0] += int(b.expediente is not None and b.expediente == r)
+    return {"cambios": cambios,
+            "calibracion": {k: {"aciertos": ok, "bloques": n} for k, (ok, n) in sorted(calibracion.items())}}

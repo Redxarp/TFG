@@ -193,3 +193,28 @@ def test_restaurar_deshace_la_seudonimizacion_en_local():
     e = ev(1, 0, 5, "Llamada", tipo="llamada", participantes=["jf@riasaltas.example"])
     alias = seudonimizar("jf@riasaltas.example").split("@")[0]
     assert restaurar(f"Llamada con {alias} sobre la demanda", [e]) == "Llamada con jf sobre la demanda"
+
+
+def test_normaliza_formato_de_id_pero_no_inventa():
+    from imputacion.motor.llm import normalizar_id
+
+    ids = {e.id for e in EXPS} | {"INT-GEST"}
+    assert normalizar_id("2026-0003", ids) == "EXP-2026-0003"
+    assert normalizar_id("exp-2026-0001", ids) == "EXP-2026-0001"
+    assert normalizar_id("int-gest", ids) == "INT-GEST"
+    assert normalizar_id("2026-9999", ids) is None
+
+
+class LLMSinOpinion:
+    modelo = "x"
+
+    def completar(self, sistema, mensaje):
+        return '{"expediente": null, "confianza": 0.1, "explicacion": "no sé", "descripcion": ""}'
+
+
+def test_el_llm_no_puede_borrar_una_propuesta():
+    eventos = [ev(1, 0, 15, "Llamada de Teams con jf", tipo="llamada", participantes=["jf@riasaltas.example"])]
+    bloques = MotorImputacion(EXPS, "reglas").proponer(eventos)
+    salida = refinar(bloques, eventos, EXPS, LLMSinOpinion())
+    assert salida[0].expediente == bloques[0].expediente and salida[0].estado == "revisar"
+    assert any("sin información suficiente" in linea for linea in salida[0].explicacion)

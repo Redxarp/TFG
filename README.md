@@ -81,6 +81,7 @@ data/  results/         dataset y resultados generados
 
 Ver [`results/informe.md`](results/informe.md) y [`docs/metricas_y_riesgos.md`](docs/metricas_y_riesgos.md).
 En resumen, con el modo híbrido sobre 5 datasets la precisión es de ~98 % de los minutos propuestos y
-la exactitud global de ~88 % (v0.2, tras la primera iteración de análisis de errores). El límite principal es el trabajo sin rastro digital. Son cifras
+la exactitud global de ~88 % (v0.2, tras la primera iteración de análisis de errores). Con un LLM local (`qwen2.5:7b`) revisando
+solo los bloques dudosos, la exactitud global de la semilla principal sube del 87,0 % al 90,1 %. El límite principal es el trabajo sin rastro digital. Son cifras
 **optimistas** por ser datos sintéticos: el documento de riesgos explica por qué y cómo validarlas
 con datos reales.
